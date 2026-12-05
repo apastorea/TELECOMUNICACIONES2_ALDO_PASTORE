@@ -8,9 +8,10 @@ repetir una prueba.
 |---|---|---|---|---|---|
 | E00-01-FOTO | TB-01 | Pendiente | Identidad física | Pendiente | Pendiente |
 | E00-01-COMP | TB-01 | `2026-12-04_h00_compilacion_variantes.md` | Compilación `NODE_ID=1` | 2026-12-04 | APROBADA |
-| E00-01-FLASH | TB-01 | Pendiente | Grabación y puerto objetivo | Pendiente | Pendiente |
-| E00-01-UART | TB-01 | Pendiente | Arranque e identidad | Pendiente | Pendiente |
-| E00-01-LED | TB-01 | Pendiente | Secuencia visual | Pendiente | Pendiente |
+| E00-01-FLASH | TB-01 | `2026-12-05_h00_TB-01_deteccion_flash_01.md` | Identidad USB, compilación y grabación | 2026-12-05 20:35 | APROBADA |
+| E00-01-UART | TB-01 | `2026-12-05_h00_TB-01_uart_01.log`; `2026-12-05_h00_TB-01_uart_resumen_01.md` | Identidad, comandos y dos reinicios | 2026-12-05 20:36 | APROBADA |
+| E00-01-LED-OBS | TB-01 | `2026-12-05_h00_TB-01_led_observacion_01.md` | Observación directa del patrón de un pulso | 2026-12-05 20:45 | APROBADA; foto/video pendientes |
+| E00-01-LED | TB-01 | Pendiente | Video de al menos dos repeticiones del patrón | Pendiente | Pendiente |
 | E00-02-FOTO | TB-02 | Pendiente | Identidad física | Pendiente | Pendiente |
 | E00-02-COMP | TB-02 | `2026-12-04_h00_compilacion_variantes.md` | Compilación `NODE_ID=2` | 2026-12-04 | APROBADA |
 | E00-02-FLASH | TB-02 | Pendiente | Grabación y puerto objetivo | Pendiente | Pendiente |

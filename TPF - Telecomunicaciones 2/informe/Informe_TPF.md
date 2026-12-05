@@ -89,9 +89,11 @@ Se dispone de cuatro TelosB. Se asignarán tres a las aulas y uno al rol de
 *sink*. Los nodos de aula también actuarán como repetidores, por lo que no se
 reserva una placa exclusivamente para retransmisión.
 
-El nodo Wi-Fi será un ESP8266 conforme al enunciado. El uso de un Arduino Nano
-ESP32 se mantiene como alternativa condicionada a la autorización de la
-cátedra.
+El nodo Wi-Fi será un Arduino Nano ESP32 con ESPHome. Esta es una sustitución
+explícita del ESP8266 citado en el enunciado; se conserva sin cambios su función
+de nodo complementario y su integración directa con Home Assistant mediante la
+API nativa de ESPHome. La sustitución de plataforma se documenta para que la
+implementación no oculte diferencias de hardware.
 
 ### 3.2 Alcance funcional
 
@@ -153,7 +155,7 @@ TelosB aula 3 ----/                                      |
                                                            v
                                                     Home Assistant
 
-ESP8266 o Nano ESP32 ------ Wi-Fi / API ESPHome -----------^
+Arduino Nano ESP32 -------- Wi-Fi / API ESPHome -----------^
 ```
 
 ### 5.1 Responsabilidades
@@ -294,7 +296,22 @@ físico. La integración deberá usar la API nativa.
 
 ### 9.1 Verificación de hardware
 
-**Pendiente de ejecución.**
+La verificación individual se realiza antes de incorporar radio o sensores. El
+primer ensayo físico produjo los siguientes resultados:
+
+| Placa | Identidad USB | Compilación | Grabación | UART y reinicios | Patrón LED | Evidencia física |
+|---|---|---|---|---|---|---|
+| TB-01 | FTDI `0403:6001`, serie `MFUD5VNF` | Aprobada | Aprobada, 17118 bytes | Aprobada, dos reinicios | Aprobado por observación directa | Foto y video pendientes |
+| TB-02 | Pendiente | Aprobada previamente | Pendiente | Pendiente | Pendiente | Pendiente |
+| TB-03 | Pendiente | Aprobada previamente | Pendiente | Pendiente | Pendiente | Pendiente |
+| TB-04 | Pendiente | Aprobada previamente | Pendiente | Pendiente | Pendiente | Pendiente |
+
+TB-01 informó `NODE_ID=1`, `MCU=MSP430F1611`, UART a 9600 bit/s y RIOT
+2026.04. Respondió a los comandos de identidad, tiempo activo y control de LED,
+y recuperó la misma identidad después de dos reinicios. Los registros originales
+y sus huellas SHA-256 se conservan en
+`pruebas/hito-00-inventario/evidencias/`. El resultado global continúa
+pendiente de evidencia física hasta incorporar fotografía y video.
 
 ### 9.2 Rendimiento de la WSN
 

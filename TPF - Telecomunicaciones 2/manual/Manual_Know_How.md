@@ -12,9 +12,9 @@
 | Autor | Aldo Pastore |
 | Asignatura | Telecomunicaciones 2 |
 | Estado | Borrador evolutivo |
-| Última actualización | 2026-12-04 |
-| Hardware confirmado | 4 placas TelosB |
-| Nodo Wi-Fi | ESP8266; Nano ESP32 sujeto a autorización de la cátedra |
+| Última actualización | 2026-12-05 |
+| Hardware confirmado | 4 placas TelosB y Arduino Nano ESP32 |
+| Nodo Wi-Fi | Arduino Nano ESP32 con ESPHome |
 
 ## Índice
 
@@ -74,7 +74,7 @@ TelosB de aula ── IEEE 802.15.4 / multisalto ──> TelosB sink
                                       Mosquitto ──> Home Assistant
                                                         ^
                                                         │ API nativa
-                                             ESP8266 / Nano ESP32
+                                              Arduino Nano ESP32
 ```
 
 ## 3. Inventario y prerrequisitos
@@ -295,14 +295,15 @@ La pasarela debe:
 
 ## 11. Nodo ESPHome
 
-La rama Wi-Fi se integrará directamente mediante la API nativa de ESPHome, sin
-pasar por Mosquitto. Mantendrá nombres de entidades equivalentes tanto con
-ESP8266 como con Nano ESP32.
+La rama Wi-Fi utilizará un Arduino Nano ESP32 y se integrará directamente
+mediante la API nativa de ESPHome, sin pasar por Mosquitto. El cambio respecto
+del ESP8266 citado en el enunciado se documenta como sustitución de plataforma;
+la función exigida y el mecanismo de integración permanecen iguales.
 
 | Decisión | Estado |
 |---|---|
-| ESP8266 conforme al enunciado | Alternativa base |
-| Arduino Nano ESP32 | Pendiente de autorización docente |
+| Arduino Nano ESP32 | Seleccionado |
+| ESP8266 citado en el enunciado | No se implementará |
 | Sensor y pin definitivo | Pendiente de validación física |
 
 ## 12. Ensayos y análisis
@@ -381,7 +382,7 @@ Agregar una entrada sólo después de verificar la causa y la solución:
 | ID | Fecha | Decisión | Motivo | Alternativas | Evidencia/autoridad |
 |---|---|---|---|---|---|
 | DEC-001 | 2026-12-04 | Usar 3 TelosB de aula y 1 sink | Coincide con el alcance y el hardware disponible | Agregar relay dedicado, no viable con 4 placas | Enunciado e inventario |
-| DEC-002 | Pendiente | Placa para ESPHome | Pendiente | ESP8266 / Nano ESP32 | Confirmación docente |
+| DEC-002 | 2026-12-05 | Usar Arduino Nano ESP32 con ESPHome | Hardware disponible y decisión explícita del proyecto; conserva API nativa ESPHome | ESP8266 | Definición del responsable del TPF |
 
 ## 16. Bitácora de cambios
 

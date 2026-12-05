@@ -1,11 +1,15 @@
 # Hito 0 - Inventario y verificación individual de los TelosB
 
-## Estado actual al 2026-12-04
+## Estado actual al 2026-12-05
 
 Las cuatro variantes `NODE_ID=1..4` compilan para `BOARD=telosb`. La evidencia
 y el consumo de memoria están en
-`evidencias/2026-12-04_h00_compilacion_variantes.md`. Todavía no se detectó una
-placa en WSL; grabación, UART, LED e inspección física siguen pendientes.
+`evidencias/2026-12-04_h00_compilacion_variantes.md`.
+
+TB-01 fue detectada como FTDI `0403:6001`, serie `MFUD5VNF`, grabada con
+`NODE_ID=1` y validada mediante UART, comandos, dos reinicios y patrón LED.
+Permanecen pendientes su fotografía y video, y las pruebas físicas de TB-02 a
+TB-04.
 
 ## Propósito
 
@@ -67,6 +71,28 @@ Repetir el procedimiento completo para una sola placa a la vez:
 4. registrar el puerto detectado y los identificadores disponibles del sistema;
 5. anotar cualquier daño, soldadura, conector flojo o LED anómalo.
 
+En Windows con WSL 2, mantener Ubuntu abierta y ejecutar en PowerShell con
+privilegios:
+
+```powershell
+usbipd list
+usbipd bind --busid <BUSID>
+usbipd attach --wsl --busid <BUSID> --auto-attach
+```
+
+`bind` sólo es necesario si el dispositivo aparece como `Not shared`. Antes
+de adjuntar se debe verificar el `VID:PID` y el nuevo `BUSID` por diferencia;
+no seleccionar un puerto sólo por su número COM.
+
+Confirmar dentro de WSL:
+
+```bash
+ls -l /dev/ttyUSB*
+udevadm info --query=property --name=/dev/ttyUSB0
+```
+
+Registrar también el enlace estable de `/dev/serial/by-id/`, cuando exista.
+
 ### 3. Compilar el diagnóstico
 
 1. Configurar el identificador lógico correspondiente a la etiqueta.
@@ -98,6 +124,18 @@ No continuar si el firmware no contiene una identificación visible por UART.
 6. comprobar la secuencia de LED definida por el firmware;
 7. ejecutar cada comando de diagnóstico disponible;
 8. reiniciar de nuevo y confirmar que el comportamiento se repite.
+
+Para conservar el log original de `pyterm`:
+
+```bash
+PYTERMLOGDIR=/tmp/tpf-h00-uart \
+PYTERMSESSION=AAAA-MM-DD_TB-0N_uart_01 \
+bash compilar_wsl.sh term N /dev/ttyUSB0
+```
+
+El registro original se copia a `evidencias/` y se conserva sin corregir. Si
+contiene caracteres de control del reinicio, se añade un resumen legible y una
+huella SHA-256; nunca se reemplaza el original.
 
 ### 5. Registrar el resultado
 
