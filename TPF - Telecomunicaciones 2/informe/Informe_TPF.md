@@ -365,7 +365,8 @@ ESPHome sin credenciales.
 
 ### B. Datos originales
 
-Guardar en `evidencias/datos/` con un archivo de metadatos por ensayo.
+Guardar originales en `datos/crudos/` y derivados reproducibles en
+`datos/procesados/`, con un archivo de metadatos por ensayo.
 
 ### C. Inventario de imágenes
 

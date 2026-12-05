@@ -161,24 +161,32 @@ rutas dinámicas y, finalmente, la cadena MQTT/Home Assistant.
 
 ### 6.1 Lista de comprobación
 
-- [ ] Confirmar sistema operativo y método de acceso a RIOT.
-- [ ] Registrar la revisión exacta de RIOT.
-- [ ] Confirmar que `BOARD=telosb` compila un ejemplo mínimo.
+- [x] Confirmar sistema operativo y método de acceso a RIOT: Ubuntu 26.04 en WSL 2.
+- [x] Registrar la revisión exacta de RIOT: 2026.04, commit `835e7a8b85`.
+- [x] Confirmar que `BOARD=telosb` compila el diagnóstico individual.
 - [ ] Identificar los cuatro puertos serie.
 - [ ] Etiquetar físicamente cada placa.
 - [ ] Verificar el procedimiento de grabación y reinicio.
-- [ ] Guardar la primera captura de compilación y UART.
+- [x] Guardar el primer registro de compilación.
+- [ ] Guardar la primera captura UART.
 
 ### 6.2 Registro de comandos
 
-Incorporar aquí únicamente comandos ejecutados y comprobados. Formato sugerido:
+El comando comprobado para el diagnóstico es:
 
 ```bash
-# Objetivo: compilar el firmware del nodo 2
-# Entorno: pendiente de completar
-# Resultado: pendiente de validar
-make BOARD=telosb ...
+# Ejecutar desde firmware/telosb/diagnostico_individual dentro de WSL
+bash compilar_wsl.sh build 1
 ```
+
+La compilación directa desde la carpeta del proyecto falla porque RIOT no
+admite espacios en `APPDIR`. El script usa
+`~/.cache/tpf-teleco2/diagnostico_individual`, conserva el código fuente en el
+repositorio y no altera `/home/aldop/RIOT`.
+
+Resultado comprobado el 2026-12-04 para `NODE_ID=1`: `text=15740`,
+`data=1378`, `bss=1036`; uso calculado de flash `text+data=17118` bytes y RAM
+estática `data+bss=2414` bytes. Esto valida la compilación, no la placa física.
 
 ## 7. Verificación individual de los TelosB
 

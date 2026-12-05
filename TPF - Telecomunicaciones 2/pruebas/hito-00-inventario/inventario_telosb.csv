@@ -1,0 +1,5 @@
+etiqueta_fisica,id_logico,rol,aula_o_ubicacion,puerto_serie,identificador_sistema,estado_fisico,fecha_inventario,observaciones
+TB-01,1,sink,servidor,,,,,
+TB-02,2,nodo_aula,aula_01,,,,,
+TB-03,3,nodo_aula,aula_02,,,,,
+TB-04,4,nodo_aula,aula_03,,,,,

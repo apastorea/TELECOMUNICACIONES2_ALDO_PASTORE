@@ -1,0 +1,28 @@
+# Índice de evidencias del Hito 0
+
+Guardar los archivos originales dentro de este directorio o en el repositorio de
+evidencias definido para la entrega. No reemplazar una evidencia anterior al
+repetir una prueba.
+
+| ID | Placa | Archivo o enlace | Qué demuestra | Fecha/hora | Resultado asociado |
+|---|---|---|---|---|---|
+| E00-01-FOTO | TB-01 | Pendiente | Identidad física | Pendiente | Pendiente |
+| E00-01-COMP | TB-01 | `2026-12-04_h00_compilacion_variantes.md` | Compilación `NODE_ID=1` | 2026-12-04 | APROBADA |
+| E00-01-FLASH | TB-01 | Pendiente | Grabación y puerto objetivo | Pendiente | Pendiente |
+| E00-01-UART | TB-01 | Pendiente | Arranque e identidad | Pendiente | Pendiente |
+| E00-01-LED | TB-01 | Pendiente | Secuencia visual | Pendiente | Pendiente |
+| E00-02-FOTO | TB-02 | Pendiente | Identidad física | Pendiente | Pendiente |
+| E00-02-COMP | TB-02 | `2026-12-04_h00_compilacion_variantes.md` | Compilación `NODE_ID=2` | 2026-12-04 | APROBADA |
+| E00-02-FLASH | TB-02 | Pendiente | Grabación y puerto objetivo | Pendiente | Pendiente |
+| E00-02-UART | TB-02 | Pendiente | Arranque e identidad | Pendiente | Pendiente |
+| E00-02-LED | TB-02 | Pendiente | Secuencia visual | Pendiente | Pendiente |
+| E00-03-FOTO | TB-03 | Pendiente | Identidad física | Pendiente | Pendiente |
+| E00-03-COMP | TB-03 | `2026-12-04_h00_compilacion_variantes.md` | Compilación `NODE_ID=3` | 2026-12-04 | APROBADA |
+| E00-03-FLASH | TB-03 | Pendiente | Grabación y puerto objetivo | Pendiente | Pendiente |
+| E00-03-UART | TB-03 | Pendiente | Arranque e identidad | Pendiente | Pendiente |
+| E00-03-LED | TB-03 | Pendiente | Secuencia visual | Pendiente | Pendiente |
+| E00-04-FOTO | TB-04 | Pendiente | Identidad física | Pendiente | Pendiente |
+| E00-04-COMP | TB-04 | `2026-12-04_h00_compilacion_variantes.md` | Compilación `NODE_ID=4` | 2026-12-04 | APROBADA |
+| E00-04-FLASH | TB-04 | Pendiente | Grabación y puerto objetivo | Pendiente | Pendiente |
+| E00-04-UART | TB-04 | Pendiente | Arranque e identidad | Pendiente | Pendiente |
+| E00-04-LED | TB-04 | Pendiente | Secuencia visual | Pendiente | Pendiente |

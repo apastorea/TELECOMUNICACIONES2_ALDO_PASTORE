@@ -1,0 +1,5 @@
+# Los archivos ejecutados o compilados en WSL deben conservar LF.
+*.sh text eol=lf
+Makefile text eol=lf
+*.c text eol=lf
+*.h text eol=lf
