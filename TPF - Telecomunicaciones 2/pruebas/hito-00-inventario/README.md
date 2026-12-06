@@ -10,7 +10,13 @@ TB-01 fue detectada como FTDI `0403:6001`, serie `MFUD5VNF`, grabada con
 `NODE_ID=1` y validada mediante UART, comandos, dos reinicios y patrón LED.
 Su fotografía original y el enlace al video demostrativo fueron incorporados.
 La verificación individual de TB-01 está aprobada; permanecen pendientes las
-pruebas físicas de TB-02 a TB-04.
+pruebas físicas de TB-03 y TB-04.
+
+TB-02 fue detectada como FTDI `0403:6001`, serie `MFUD5W25`, grabada con
+`NODE_ID=2` y validada mediante UART, comandos, dos reinicios y el patrón de dos
+pulsos. Su diagnóstico funcional está aprobado; faltan fotografía y video. Los
+sensores y la radio permanecen diferidos a los hitos específicos exigidos por el
+enunciado.
 
 ## Propósito
 

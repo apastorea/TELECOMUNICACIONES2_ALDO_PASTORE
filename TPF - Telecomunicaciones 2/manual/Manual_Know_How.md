@@ -203,7 +203,7 @@ Antes de construir la red, repetir en cada placa:
 | TelosB | Puerto | Firmware de prueba | UART | Radio | Sensores | Evidencia |
 |---|---|---|---|---|---|---|
 | 01 | COM8 / `/dev/ttyUSB0` | Diagnóstico `NODE_ID=1` | Aprobada | Pendiente | Pendiente | `E00-01-*` |
-| 02 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
+| 02 | COM7 / `/dev/ttyUSB0` | Diagnóstico `NODE_ID=2` | Aprobada | Pendiente | Pendiente | `E00-02-*` |
 | 03 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
 | 04 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
 
@@ -390,4 +390,5 @@ Agregar una entrada sólo después de verificar la causa y la solución:
 |---|---|---|---|
 | 2026-12-04 | Creación de la estructura inicial del manual | Aldo Pastore / asistencia técnica | Borrador |
 | 2026-12-05 | Verificación individual completa de TB-01 e incorporación de foto y video | Aldo Pastore / asistencia técnica | Validada |
+| 2026-12-05 | Verificación funcional de TB-02; evidencia audiovisual pendiente | Aldo Pastore / asistencia técnica | Validada en Hito 0 |
 

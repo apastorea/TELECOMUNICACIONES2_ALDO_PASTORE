@@ -14,9 +14,11 @@ repetir una prueba.
 | E00-01-LED | TB-01 | [`VID-001`](https://youtu.be/QrYDzKOOjjw); `2026-12-05_h00_TB-01_evidencia_audiovisual_01.md` | Video demostrativo asociado al patrón LED | 2026-12-05 | INCORPORADA; patrón aprobado por `E00-01-LED-OBS` |
 | E00-02-FOTO | TB-02 | Pendiente | Identidad física | Pendiente | Pendiente |
 | E00-02-COMP | TB-02 | `2026-12-04_h00_compilacion_variantes.md` | Compilación `NODE_ID=2` | 2026-12-04 | APROBADA |
-| E00-02-FLASH | TB-02 | Pendiente | Grabación y puerto objetivo | Pendiente | Pendiente |
-| E00-02-UART | TB-02 | Pendiente | Arranque e identidad | Pendiente | Pendiente |
-| E00-02-LED | TB-02 | Pendiente | Secuencia visual | Pendiente | Pendiente |
+| E00-02-FLASH | TB-02 | `2026-12-05_h00_TB-02_deteccion_flash_01.md` | Identidad USB, memoria y grabación | 2026-12-05 21:34 | APROBADA |
+| E00-02-UART | TB-02 | `2026-12-05_h00_TB-02_uart_01.log`; `2026-12-05_h00_TB-02_uart_resumen_01.md` | Identidad, comandos y dos reinicios | 2026-12-05 21:36 | APROBADA |
+| E00-02-REQ | TB-02 | `2026-12-05_h00_TB-02_trazabilidad_enunciado_01.md` | Requisitos verificados y diferidos frente al enunciado | 2026-12-05 | ACTUALIZADA |
+| E00-02-LED-OBS | TB-02 | `2026-12-05_h00_TB-02_led_observacion_01.md` | Observación directa del patrón de dos pulsos | 2026-12-05 21:46 | APROBADA |
+| E00-02-LED | TB-02 | Pendiente | Video del patrón de dos pulsos | Pendiente | Pendiente |
 | E00-03-FOTO | TB-03 | Pendiente | Identidad física | Pendiente | Pendiente |
 | E00-03-COMP | TB-03 | `2026-12-04_h00_compilacion_variantes.md` | Compilación `NODE_ID=3` | 2026-12-04 | APROBADA |
 | E00-03-FLASH | TB-03 | Pendiente | Grabación y puerto objetivo | Pendiente | Pendiente |
