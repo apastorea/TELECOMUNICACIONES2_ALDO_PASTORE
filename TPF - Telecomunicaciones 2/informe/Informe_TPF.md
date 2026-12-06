@@ -303,7 +303,7 @@ campaña de verificación produjo los siguientes resultados:
 |---|---|---|---|---|---|---|
 | TB-01 | FTDI `0403:6001`, serie `MFUD5VNF` | Aprobada | Aprobada, 17118 bytes | Aprobada, dos reinicios | Aprobado por observación directa | Foto incorporada y video enlazado |
 | TB-02 | FTDI `0403:6001`, serie `MFUD5W25` | Aprobada | Aprobada, 17118 bytes | Aprobada, dos reinicios | Aprobado por observación directa | Foto incorporada y video enlazado |
-| TB-03 | Pendiente | Aprobada previamente | Pendiente | Pendiente | Pendiente | Pendiente |
+| TB-03 | FTDI `0403:6001`, serie `MFUD5SIW` | Aprobada | Aprobada, 17122 bytes | Aprobada, dos reinicios | Aprobado por observación directa | Foto y video pendientes |
 | TB-04 | Pendiente | Aprobada previamente | Pendiente | Pendiente | Pendiente | Pendiente |
 
 TB-01 informó `NODE_ID=1`, `MCU=MSP430F1611`, UART a 9600 bit/s y RIOT
@@ -313,7 +313,8 @@ y sus huellas SHA-256 se conservan en
 `pruebas/hito-00-inventario/evidencias/`. La fotografía `IMG-001` muestra la
 placa conectada y la etiqueta `TB-01` legible; el video `VID-001` quedó enlazado
 como respaldo del patrón. La prueba individual de TB-01 está aprobada. El Hito 0
-global continúa abierto hasta completar las pruebas físicas de TB-03 y TB-04.
+global continúa abierto hasta incorporar la evidencia audiovisual de TB-03 y
+completar la prueba física de TB-04.
 
 TB-02 informó `NODE_ID=2` y el patrón de dos pulsos en LED0. Respondió a los
 comandos de identidad, tiempo activo y control de LED, y conservó la identidad
@@ -321,6 +322,17 @@ después de dos reinicios. La fotografía `IMG-002` y el video `VID-006` quedaro
 incorporados; la prueba individual está aprobada. Sensores, radio, canal,
 potencia y funciones WSN no forman parte de este diagnóstico y permanecen
 diferidos a sus hitos.
+
+TB-03 fue identificada como FTDI `MFUD5SIW` en `COM6` y `/dev/ttyUSB0` antes de
+la grabación. El firmware `NODE_ID=3` ocupó 17122 bytes de flash y 2414 bytes de
+RAM estática. GoodFET programó y reinició la placa correctamente; la UART a
+9600 bit/s respondió a identidad, tiempo activo, control de LED y versión, y
+conservó la identidad después de dos reinicios. El primer `help` se mezcló con
+bytes residuales y llegó como `he`; la repetición individual fue correcta y el
+registro original conserva ambos hechos. La validación electrónica está
+aprobada. El operador confirmó tres pulsos cortos, pausa y repetición, por lo que
+la validación funcional individual está aprobada; la fotografía y el video
+siguen pendientes.
 
 ![Placa TelosB conectada por USB con la etiqueta TB-02 legible](../evidencias/imagenes/2026-12-05_h00_TB-02_foto_identidad_01.jpeg)
 

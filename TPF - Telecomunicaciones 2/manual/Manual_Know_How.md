@@ -166,9 +166,9 @@ rutas dinámicas y, finalmente, la cadena MQTT/Home Assistant.
 - [x] Confirmar que `BOARD=telosb` compila el diagnóstico individual.
 - [ ] Identificar los cuatro puertos serie.
 - [ ] Etiquetar físicamente cada placa.
-- [ ] Verificar el procedimiento de grabación y reinicio.
+- [x] Verificar el procedimiento de grabación y reinicio.
 - [x] Guardar el primer registro de compilación.
-- [ ] Guardar la primera captura UART.
+- [x] Guardar la primera captura UART.
 
 ### 6.2 Registro de comandos
 
@@ -188,6 +188,16 @@ Resultado comprobado el 2026-12-04 para `NODE_ID=1`: `text=15740`,
 `data=1378`, `bss=1036`; uso calculado de flash `text+data=17118` bytes y RAM
 estática `data+bss=2414` bytes. Esto valida la compilación, no la placa física.
 
+Para `pyterm`, `PYTERMLOGDIR` no debe contener espacios porque RIOT pasa esa
+ruta como argumento sin conservar las comillas. Usar un directorio temporal y
+copiar después el original sin modificarlo:
+
+```bash
+PYTERMLOGDIR=/tmp/tpf-h00-uart \
+PYTERMSESSION=AAAA-MM-DD_TB-0N_uart_01 \
+bash compilar_wsl.sh term N /dev/ttyUSB0
+```
+
 ## 7. Verificación individual de los TelosB
 
 Antes de construir la red, repetir en cada placa:
@@ -204,7 +214,7 @@ Antes de construir la red, repetir en cada placa:
 |---|---|---|---|---|---|---|
 | 01 | COM8 / `/dev/ttyUSB0` | Diagnóstico `NODE_ID=1` | Aprobada | Pendiente | Pendiente | `E00-01-*` |
 | 02 | COM7 / `/dev/ttyUSB0` | Diagnóstico `NODE_ID=2` | Aprobada | Pendiente | Pendiente | `E00-02-*` |
-| 03 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
+| 03 | COM6 / `/dev/ttyUSB0` | Diagnóstico `NODE_ID=3` | Aprobada | Pendiente | Pendiente | `E00-03-*`; función aprobada, foto/video pendientes |
 | 04 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
 
 ## 8. Desarrollo incremental de la WSN
@@ -393,4 +403,5 @@ Agregar una entrada sólo después de verificar la causa y la solución:
 | 2026-12-04 | Creación de la estructura inicial del manual | Aldo Pastore / asistencia técnica | Borrador |
 | 2026-12-05 | Verificación individual completa de TB-01 e incorporación de foto y video | Aldo Pastore / asistencia técnica | Validada |
 | 2026-12-05 | Verificación individual completa de TB-02 e incorporación de foto y video | Aldo Pastore / asistencia técnica | Validada |
+| 2026-12-05 | Verificación funcional de TB-03: flash, UART, comandos, reinicios y patrón LED; foto/video pendientes | Aldo Pastore / asistencia técnica | Validada funcionalmente |
 

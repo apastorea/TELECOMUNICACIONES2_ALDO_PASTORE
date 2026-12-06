@@ -9,14 +9,20 @@ y el consumo de memoria están en
 TB-01 fue detectada como FTDI `0403:6001`, serie `MFUD5VNF`, grabada con
 `NODE_ID=1` y validada mediante UART, comandos, dos reinicios y patrón LED.
 Su fotografía original y el enlace al video demostrativo fueron incorporados.
-La verificación individual de TB-01 está aprobada; permanecen pendientes las
-pruebas físicas de TB-03 y TB-04.
+La verificación individual de TB-01 está aprobada.
 
 TB-02 fue detectada como FTDI `0403:6001`, serie `MFUD5W25`, grabada con
 `NODE_ID=2` y validada mediante UART, comandos, dos reinicios y el patrón de dos
 pulsos. Su fotografía original y el enlace al video demostrativo fueron
 incorporados; la verificación individual está aprobada. Los sensores y la radio
 permanecen diferidos a los hitos específicos exigidos por el enunciado.
+
+TB-03 fue detectada como FTDI `0403:6001`, serie `MFUD5SIW`, grabada con
+`NODE_ID=3` y validada por UART, comandos y dos reinicios. La compilación actual
+ocupó 17122 bytes de flash y 2414 bytes de RAM estática. El operador confirmó
+los tres pulsos, pausa y repetición; la verificación funcional individual está
+aprobada. Su fotografía y video permanecen pendientes. La prueba completa de
+TB-04 también continúa pendiente.
 
 ## Propósito
 
@@ -84,12 +90,14 @@ privilegios:
 ```powershell
 usbipd list
 usbipd bind --busid <BUSID>
-usbipd attach --wsl --busid <BUSID> --auto-attach
+usbipd attach --wsl --busid <BUSID>
 ```
 
 `bind` sólo es necesario si el dispositivo aparece como `Not shared`. Antes
 de adjuntar se debe verificar el `VID:PID` y el nuevo `BUSID` por diferencia;
-no seleccionar un puerto sólo por su número COM.
+no seleccionar un puerto sólo por su número COM. Para la verificación de una
+placa por vez se prefiere el adjunto único. La opción `--auto-attach` mantiene
+un proceso persistente y debe detenerse antes de cambiar de TelosB.
 
 Confirmar dentro de WSL:
 
