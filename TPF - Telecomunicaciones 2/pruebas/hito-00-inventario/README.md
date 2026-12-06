@@ -14,9 +14,9 @@ pruebas físicas de TB-03 y TB-04.
 
 TB-02 fue detectada como FTDI `0403:6001`, serie `MFUD5W25`, grabada con
 `NODE_ID=2` y validada mediante UART, comandos, dos reinicios y el patrón de dos
-pulsos. Su diagnóstico funcional está aprobado; faltan fotografía y video. Los
-sensores y la radio permanecen diferidos a los hitos específicos exigidos por el
-enunciado.
+pulsos. Su fotografía original y el enlace al video demostrativo fueron
+incorporados; la verificación individual está aprobada. Los sensores y la radio
+permanecen diferidos a los hitos específicos exigidos por el enunciado.
 
 ## Propósito
 

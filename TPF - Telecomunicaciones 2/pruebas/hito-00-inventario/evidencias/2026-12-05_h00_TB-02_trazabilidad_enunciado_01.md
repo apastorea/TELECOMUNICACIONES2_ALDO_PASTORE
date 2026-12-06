@@ -13,7 +13,7 @@ prueba de diagnóstico como una validación completa del nodo WSN.
 | Grabación y salida serie | VERIFICADO | GoodFET y UART a 9600 bit/s |
 | Reinicio reproducible | VERIFICADO | Dos reinicios con identidad estable |
 | Patrón LED de identidad | VERIFICADO: dos pulsos, pausa y repetición | Acta `E00-02-LED-OBS` |
-| Fotografía y video | PENDIENTE | `E00-02-FOTO` y `E00-02-LED` |
+| Fotografía y video | VERIFICADO: evidencia incorporada | `E00-02-FOTO` y `E00-02-LED` |
 | Sensores de luz, temperatura, humedad y batería | DIFERIDO | Hito de sensores; no usados por el diagnóstico |
 | Controladores y unidades de sensores | DIFERIDO | Verificar hardware presente y conversiones válidas |
 | Radio IEEE 802.15.4, canal y potencia | DIFERIDO | Hito de enlace; no usados por el diagnóstico |
@@ -28,7 +28,7 @@ prueba de diagnóstico como una validación completa del nodo WSN.
 ## Criterio de aprobación individual
 
 La verificación funcional de TB-02 en el Hito 0 está aprobada y significa que la
-placa está apta para continuar con sensores y radio. El cierre documental sigue
-pendiente de fotografía y video. La aprobación no significa que TB-02 ya
-funciona como nodo WSN completo ni que cumple por sí sola las etapas de
+placa está apta para continuar con sensores y radio. La evidencia audiovisual
+del diagnóstico individual está incorporada. La aprobación no significa que
+TB-02 ya funciona como nodo WSN completo ni que cumple por sí sola las etapas de
 enrutamiento e integración.

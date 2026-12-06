@@ -302,7 +302,7 @@ campaña de verificación produjo los siguientes resultados:
 | Placa | Identidad USB | Compilación | Grabación | UART y reinicios | Patrón LED | Evidencia física |
 |---|---|---|---|---|---|---|
 | TB-01 | FTDI `0403:6001`, serie `MFUD5VNF` | Aprobada | Aprobada, 17118 bytes | Aprobada, dos reinicios | Aprobado por observación directa | Foto incorporada y video enlazado |
-| TB-02 | FTDI `0403:6001`, serie `MFUD5W25` | Aprobada | Aprobada, 17118 bytes | Aprobada, dos reinicios | Aprobado por observación directa | Foto y video pendientes |
+| TB-02 | FTDI `0403:6001`, serie `MFUD5W25` | Aprobada | Aprobada, 17118 bytes | Aprobada, dos reinicios | Aprobado por observación directa | Foto incorporada y video enlazado |
 | TB-03 | Pendiente | Aprobada previamente | Pendiente | Pendiente | Pendiente | Pendiente |
 | TB-04 | Pendiente | Aprobada previamente | Pendiente | Pendiente | Pendiente | Pendiente |
 
@@ -313,14 +313,16 @@ y sus huellas SHA-256 se conservan en
 `pruebas/hito-00-inventario/evidencias/`. La fotografía `IMG-001` muestra la
 placa conectada y la etiqueta `TB-01` legible; el video `VID-001` quedó enlazado
 como respaldo del patrón. La prueba individual de TB-01 está aprobada. El Hito 0
-global continúa abierto hasta incorporar la evidencia audiovisual de TB-02 y
-completar las pruebas físicas de TB-03 y TB-04.
+global continúa abierto hasta completar las pruebas físicas de TB-03 y TB-04.
 
 TB-02 informó `NODE_ID=2` y el patrón de dos pulsos en LED0. Respondió a los
 comandos de identidad, tiempo activo y control de LED, y conservó la identidad
-después de dos reinicios. La prueba funcional individual está aprobada; falta
-incorporar su fotografía y video. Sensores, radio, canal, potencia y funciones
-WSN no forman parte de este diagnóstico y permanecen diferidos a sus hitos.
+después de dos reinicios. La fotografía `IMG-002` y el video `VID-006` quedaron
+incorporados; la prueba individual está aprobada. Sensores, radio, canal,
+potencia y funciones WSN no forman parte de este diagnóstico y permanecen
+diferidos a sus hitos.
+
+![Placa TelosB conectada por USB con la etiqueta TB-02 legible](../evidencias/imagenes/2026-12-05_h00_TB-02_foto_identidad_01.jpeg)
 
 ![Placa TelosB conectada por USB con la etiqueta TB-01 legible](../evidencias/imagenes/2026-12-05_h00_TB-01_foto_identidad_01.jpeg)
 
@@ -401,12 +403,14 @@ Guardar originales en `datos/crudos/` y derivados reproducibles en
 | ID | Archivo | Descripción | Sección |
 |---|---|---|---|
 | IMG-001 | `2026-12-05_h00_TB-01_foto_identidad_01.jpeg` | Placa TelosB conectada por USB y etiqueta `TB-01` legible | 9.1 |
+| IMG-002 | `2026-12-05_h00_TB-02_foto_identidad_01.jpeg` | Placa TelosB conectada por USB y etiqueta `TB-02` legible | 9.1 |
 
 ### D. Videos demostrativos
 
 | ID | Contenido | URL pública/compartible | Fecha |
 |---|---|---|---|
 | VID-001 | TB-01: patrón LED de identificación | [YouTube](https://youtu.be/QrYDzKOOjjw) | 2026-12-05 |
+| VID-006 | TB-02: patrón LED de dos pulsos | [YouTube](https://youtu.be/TVPIYxqgpro) | 2026-12-05 |
 | VID-002 | Ruta multisalto | Pendiente | Pendiente |
 | VID-003 | Recuperación de ruta | Pendiente | Pendiente |
 | VID-004 | Sistema completo | Pendiente | Pendiente |

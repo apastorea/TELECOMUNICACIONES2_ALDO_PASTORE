@@ -20,15 +20,9 @@ y vuelve a repetirlos”.
 **APROBADA** la comprobación funcional del patrón LED correspondiente a
 `NODE_ID=2`.
 
-Esta acta registra la observación contemporánea, pero no sustituye la evidencia
-audiovisual. Permanecen pendientes:
+Esta acta registra la observación contemporánea. El respaldo audiovisual se
+incorporó posteriormente y está inventariado en
+`2026-12-05_h00_TB-02_evidencia_audiovisual_01.md`:
 
-- fotografía de la placa completa con la etiqueta `TB-02` legible;
-- video corto donde se observen al menos dos repeticiones del patrón.
-
-Nombres previstos:
-
-```text
-2026-12-05_h00_TB-02_foto_identidad_01.jpeg
-2026-12-05_h00_TB-02_led_patron_01
-```
+- fotografía original `IMG-002`, con la etiqueta `TB-02` legible;
+- video `VID-006`: [patrón LED de TB-02](https://youtu.be/TVPIYxqgpro).

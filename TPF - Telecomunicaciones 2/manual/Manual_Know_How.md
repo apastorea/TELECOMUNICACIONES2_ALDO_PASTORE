@@ -338,6 +338,7 @@ Guardar los originales en `evidencias/imagenes/` y registrar cada imagen:
 | ID | Archivo | Qué demuestra | Fecha | Uso previsto |
 |---|---|---|---|---|
 | IMG-001 | [`2026-12-05_h00_TB-01_foto_identidad_01.jpeg`](../evidencias/imagenes/2026-12-05_h00_TB-01_foto_identidad_01.jpeg) | Placa TelosB conectada por USB con etiqueta `TB-01` legible | 2026-12-05 | Manual/informe/presentación |
+| IMG-002 | [`2026-12-05_h00_TB-02_foto_identidad_01.jpeg`](../evidencias/imagenes/2026-12-05_h00_TB-02_foto_identidad_01.jpeg) | Placa TelosB conectada por USB con etiqueta `TB-02` legible | 2026-12-05 | Manual/informe/presentación |
 
 Para insertar una imagen en Markdown:
 
@@ -356,6 +357,7 @@ descripción y fecha:
 | ID | Demostración | Enlace | Fecha | Estado |
 |---|---|---|---|---|
 | VID-001 | TB-01: patrón LED de identificación | [YouTube](https://youtu.be/QrYDzKOOjjw) | 2026-12-05 | Enlace incorporado; patrón aprobado por observación directa |
+| VID-006 | TB-02: patrón LED de dos pulsos | [YouTube](https://youtu.be/TVPIYxqgpro) | 2026-12-05 | Enlace incorporado; patrón aprobado por observación directa |
 | VID-002 | Ruta multisalto | Pendiente | Pendiente | Pendiente |
 | VID-003 | Recuperación de ruta | Pendiente | Pendiente | Pendiente |
 | VID-004 | Integración completa | Pendiente | Pendiente | Pendiente |
@@ -390,5 +392,5 @@ Agregar una entrada sólo después de verificar la causa y la solución:
 |---|---|---|---|
 | 2026-12-04 | Creación de la estructura inicial del manual | Aldo Pastore / asistencia técnica | Borrador |
 | 2026-12-05 | Verificación individual completa de TB-01 e incorporación de foto y video | Aldo Pastore / asistencia técnica | Validada |
-| 2026-12-05 | Verificación funcional de TB-02; evidencia audiovisual pendiente | Aldo Pastore / asistencia técnica | Validada en Hito 0 |
+| 2026-12-05 | Verificación individual completa de TB-02 e incorporación de foto y video | Aldo Pastore / asistencia técnica | Validada |
 

@@ -1,5 +1,5 @@
 etiqueta_fisica,id_logico,rol,aula_o_ubicacion,puerto_serie,identificador_sistema,estado_fisico,fecha_inventario,observaciones
 TB-01,1,sink,servidor,COM8;/dev/ttyUSB0,FTDI 0403:6001; MFUD5VNF; BUSID 4-2; MTM-CM5000MSP,FUNCIONAL,2026-12-05,Ensayo individual completo; fotografía original y video incorporados
-TB-02,2,nodo_aula,aula_01,COM7;/dev/ttyUSB0,FTDI 0403:6001; MFUD5W25; BUSID 4-2; MTM-CM5000MSP,FUNCIONAL_PENDIENTE_EVIDENCIA_AUDIOVISUAL,2026-12-05,Detección grabación UART reinicios y patrón LED aprobados; fotografía y video pendientes; sensores y radio diferidos
+TB-02,2,nodo_aula,aula_01,COM7;/dev/ttyUSB0,FTDI 0403:6001; MFUD5W25; BUSID 4-2; MTM-CM5000MSP,FUNCIONAL,2026-12-05,Ensayo individual completo con fotografía y video; sensores y radio diferidos
 TB-03,3,nodo_aula,aula_02,,,,,
 TB-04,4,nodo_aula,aula_03,,,,,
