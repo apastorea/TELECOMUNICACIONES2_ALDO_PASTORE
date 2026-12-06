@@ -8,8 +8,9 @@ y el consumo de memoria están en
 
 TB-01 fue detectada como FTDI `0403:6001`, serie `MFUD5VNF`, grabada con
 `NODE_ID=1` y validada mediante UART, comandos, dos reinicios y patrón LED.
-Permanecen pendientes su fotografía y video, y las pruebas físicas de TB-02 a
-TB-04.
+Su fotografía original y el enlace al video demostrativo fueron incorporados.
+La verificación individual de TB-01 está aprobada; permanecen pendientes las
+pruebas físicas de TB-02 a TB-04.
 
 ## Propósito
 

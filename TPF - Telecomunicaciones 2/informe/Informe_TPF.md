@@ -301,7 +301,7 @@ primer ensayo físico produjo los siguientes resultados:
 
 | Placa | Identidad USB | Compilación | Grabación | UART y reinicios | Patrón LED | Evidencia física |
 |---|---|---|---|---|---|---|
-| TB-01 | FTDI `0403:6001`, serie `MFUD5VNF` | Aprobada | Aprobada, 17118 bytes | Aprobada, dos reinicios | Aprobado por observación directa | Foto y video pendientes |
+| TB-01 | FTDI `0403:6001`, serie `MFUD5VNF` | Aprobada | Aprobada, 17118 bytes | Aprobada, dos reinicios | Aprobado por observación directa | Foto incorporada y video enlazado |
 | TB-02 | Pendiente | Aprobada previamente | Pendiente | Pendiente | Pendiente | Pendiente |
 | TB-03 | Pendiente | Aprobada previamente | Pendiente | Pendiente | Pendiente | Pendiente |
 | TB-04 | Pendiente | Aprobada previamente | Pendiente | Pendiente | Pendiente | Pendiente |
@@ -310,8 +310,12 @@ TB-01 informó `NODE_ID=1`, `MCU=MSP430F1611`, UART a 9600 bit/s y RIOT
 2026.04. Respondió a los comandos de identidad, tiempo activo y control de LED,
 y recuperó la misma identidad después de dos reinicios. Los registros originales
 y sus huellas SHA-256 se conservan en
-`pruebas/hito-00-inventario/evidencias/`. El resultado global continúa
-pendiente de evidencia física hasta incorporar fotografía y video.
+`pruebas/hito-00-inventario/evidencias/`. La fotografía `IMG-001` muestra la
+placa conectada y la etiqueta `TB-01` legible; el video `VID-001` quedó enlazado
+como respaldo del patrón. La prueba individual de TB-01 está aprobada. El Hito 0
+global continúa abierto hasta completar las pruebas físicas de TB-02 a TB-04.
+
+![Placa TelosB conectada por USB con la etiqueta TB-01 legible](../evidencias/imagenes/2026-12-05_h00_TB-01_foto_identidad_01.jpeg)
 
 ### 9.2 Rendimiento de la WSN
 
@@ -389,13 +393,13 @@ Guardar originales en `datos/crudos/` y derivados reproducibles en
 
 | ID | Archivo | Descripción | Sección |
 |---|---|---|---|
-| IMG-001 | Pendiente | Pendiente | Pendiente |
+| IMG-001 | `2026-12-05_h00_TB-01_foto_identidad_01.jpeg` | Placa TelosB conectada por USB y etiqueta `TB-01` legible | 9.1 |
 
 ### D. Videos demostrativos
 
 | ID | Contenido | URL pública/compartible | Fecha |
 |---|---|---|---|
-| VID-001 | Verificación individual | Pendiente | Pendiente |
+| VID-001 | TB-01: patrón LED de identificación | [YouTube](https://youtu.be/QrYDzKOOjjw) | 2026-12-05 |
 | VID-002 | Ruta multisalto | Pendiente | Pendiente |
 | VID-003 | Recuperación de ruta | Pendiente | Pendiente |
 | VID-004 | Sistema completo | Pendiente | Pendiente |

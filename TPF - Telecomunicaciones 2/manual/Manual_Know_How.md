@@ -202,7 +202,7 @@ Antes de construir la red, repetir en cada placa:
 
 | TelosB | Puerto | Firmware de prueba | UART | Radio | Sensores | Evidencia |
 |---|---|---|---|---|---|---|
-| 01 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
+| 01 | COM8 / `/dev/ttyUSB0` | Diagnóstico `NODE_ID=1` | Aprobada | Pendiente | Pendiente | `E00-01-*` |
 | 02 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
 | 03 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
 | 04 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
@@ -337,7 +337,7 @@ Guardar los originales en `evidencias/imagenes/` y registrar cada imagen:
 
 | ID | Archivo | Qué demuestra | Fecha | Uso previsto |
 |---|---|---|---|---|
-| IMG-001 | Pendiente | Pendiente | Pendiente | Manual/informe/presentación |
+| IMG-001 | [`2026-12-05_h00_TB-01_foto_identidad_01.jpeg`](../evidencias/imagenes/2026-12-05_h00_TB-01_foto_identidad_01.jpeg) | Placa TelosB conectada por USB con etiqueta `TB-01` legible | 2026-12-05 | Manual/informe/presentación |
 
 Para insertar una imagen en Markdown:
 
@@ -355,7 +355,7 @@ descripción y fecha:
 
 | ID | Demostración | Enlace | Fecha | Estado |
 |---|---|---|---|---|
-| VID-001 | Prueba individual de placas | Pendiente | Pendiente | Pendiente |
+| VID-001 | TB-01: patrón LED de identificación | [YouTube](https://youtu.be/QrYDzKOOjjw) | 2026-12-05 | Enlace incorporado; patrón aprobado por observación directa |
 | VID-002 | Ruta multisalto | Pendiente | Pendiente | Pendiente |
 | VID-003 | Recuperación de ruta | Pendiente | Pendiente | Pendiente |
 | VID-004 | Integración completa | Pendiente | Pendiente | Pendiente |
@@ -389,4 +389,5 @@ Agregar una entrada sólo después de verificar la causa y la solución:
 | Fecha | Cambio | Autor | Validación |
 |---|---|---|---|
 | 2026-12-04 | Creación de la estructura inicial del manual | Aldo Pastore / asistencia técnica | Borrador |
+| 2026-12-05 | Verificación individual completa de TB-01 e incorporación de foto y video | Aldo Pastore / asistencia técnica | Validada |
 

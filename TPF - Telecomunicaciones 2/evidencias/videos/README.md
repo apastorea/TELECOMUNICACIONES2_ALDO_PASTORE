@@ -6,7 +6,7 @@ personales y que no expongan credenciales.
 
 | ID | Demostración | Enlace | Fecha | Estado |
 |---|---|---|---|---|
-| VID-001 | Verificación individual de los cuatro TelosB | Pendiente | Pendiente | Pendiente |
+| VID-001 | TB-01: patrón LED de identificación | [YouTube](https://youtu.be/QrYDzKOOjjw) | 2026-12-05 | Enlace y metadatos verificados; patrón aprobado por observación directa |
 | VID-002 | Ruta multisalto | Pendiente | Pendiente | Pendiente |
 | VID-003 | Recuperación por un camino alternativo | Pendiente | Pendiente | Pendiente |
 | VID-004 | Incorporación o reinicio de un nodo | Pendiente | Pendiente | Pendiente |
