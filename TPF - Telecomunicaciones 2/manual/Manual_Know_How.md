@@ -214,7 +214,7 @@ Antes de construir la red, repetir en cada placa:
 |---|---|---|---|---|---|---|
 | 01 | COM8 / `/dev/ttyUSB0` | Diagnóstico `NODE_ID=1` | Aprobada | Pendiente | Pendiente | `E00-01-*` |
 | 02 | COM7 / `/dev/ttyUSB0` | Diagnóstico `NODE_ID=2` | Aprobada | Pendiente | Pendiente | `E00-02-*` |
-| 03 | COM6 / `/dev/ttyUSB0` | Diagnóstico `NODE_ID=3` | Aprobada | Pendiente | Pendiente | `E00-03-*`; función aprobada, foto/video pendientes |
+| 03 | COM6 / `/dev/ttyUSB0` | Diagnóstico `NODE_ID=3` | Aprobada | Pendiente | Pendiente | `E00-03-*`; foto y video incorporados |
 | 04 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
 
 ## 8. Desarrollo incremental de la WSN
@@ -349,6 +349,7 @@ Guardar los originales en `evidencias/imagenes/` y registrar cada imagen:
 |---|---|---|---|---|
 | IMG-001 | [`2026-12-05_h00_TB-01_foto_identidad_01.jpeg`](../evidencias/imagenes/2026-12-05_h00_TB-01_foto_identidad_01.jpeg) | Placa TelosB conectada por USB con etiqueta `TB-01` legible | 2026-12-05 | Manual/informe/presentación |
 | IMG-002 | [`2026-12-05_h00_TB-02_foto_identidad_01.jpeg`](../evidencias/imagenes/2026-12-05_h00_TB-02_foto_identidad_01.jpeg) | Placa TelosB conectada por USB con etiqueta `TB-02` legible | 2026-12-05 | Manual/informe/presentación |
+| IMG-003 | [`2026-12-05_h00_TB-03_foto_identidad_01.jpeg`](../evidencias/imagenes/2026-12-05_h00_TB-03_foto_identidad_01.jpeg) | Placa TelosB conectada por USB con etiqueta `TB-03` legible | 2026-12-05 | Manual/informe/presentación |
 
 Para insertar una imagen en Markdown:
 
@@ -368,6 +369,7 @@ descripción y fecha:
 |---|---|---|---|---|
 | VID-001 | TB-01: patrón LED de identificación | [YouTube](https://youtu.be/QrYDzKOOjjw) | 2026-12-05 | Enlace incorporado; patrón aprobado por observación directa |
 | VID-006 | TB-02: patrón LED de dos pulsos | [YouTube](https://youtu.be/TVPIYxqgpro) | 2026-12-05 | Enlace incorporado; patrón aprobado por observación directa |
+| VID-007 | TB-03: patrón LED de tres pulsos | [YouTube](https://youtu.be/rHKKi0v0sQE) | 2026-12-05 | Enlace incorporado; patrón aprobado por observación directa |
 | VID-002 | Ruta multisalto | Pendiente | Pendiente | Pendiente |
 | VID-003 | Recuperación de ruta | Pendiente | Pendiente | Pendiente |
 | VID-004 | Integración completa | Pendiente | Pendiente | Pendiente |
@@ -403,5 +405,5 @@ Agregar una entrada sólo después de verificar la causa y la solución:
 | 2026-12-04 | Creación de la estructura inicial del manual | Aldo Pastore / asistencia técnica | Borrador |
 | 2026-12-05 | Verificación individual completa de TB-01 e incorporación de foto y video | Aldo Pastore / asistencia técnica | Validada |
 | 2026-12-05 | Verificación individual completa de TB-02 e incorporación de foto y video | Aldo Pastore / asistencia técnica | Validada |
-| 2026-12-05 | Verificación funcional de TB-03: flash, UART, comandos, reinicios y patrón LED; foto/video pendientes | Aldo Pastore / asistencia técnica | Validada funcionalmente |
+| 2026-12-05 | Verificación individual completa de TB-03 e incorporación de foto y video | Aldo Pastore / asistencia técnica | Validada |
 

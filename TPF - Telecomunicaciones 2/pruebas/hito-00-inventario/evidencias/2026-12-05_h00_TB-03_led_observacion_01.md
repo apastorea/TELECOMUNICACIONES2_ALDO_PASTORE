@@ -21,4 +21,8 @@ volver a repetirlos”.
 `NODE_ID=3`.
 
 Esta acta registra la observación contemporánea. La fotografía con la etiqueta
-`TB-03` y el video demostrativo permanecen pendientes de incorporación.
+`TB-03` y el video demostrativo fueron incorporados posteriormente en
+`2026-12-05_h00_TB-03_evidencia_audiovisual_01.md`:
+
+- fotografía original `IMG-003`, con la etiqueta `TB-03` legible;
+- video `VID-007`: [patrón LED de TB-03](https://youtu.be/rHKKi0v0sQE).

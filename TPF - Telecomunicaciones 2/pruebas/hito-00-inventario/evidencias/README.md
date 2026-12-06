@@ -19,13 +19,13 @@ repetir una prueba.
 | E00-02-REQ | TB-02 | `2026-12-05_h00_TB-02_trazabilidad_enunciado_01.md` | Requisitos verificados y diferidos frente al enunciado | 2026-12-05 | ACTUALIZADA |
 | E00-02-LED-OBS | TB-02 | `2026-12-05_h00_TB-02_led_observacion_01.md` | Observación directa del patrón de dos pulsos | 2026-12-05 21:46 | APROBADA |
 | E00-02-LED | TB-02 | [`VID-006`](https://youtu.be/TVPIYxqgpro); `2026-12-05_h00_TB-02_evidencia_audiovisual_01.md` | Video asociado al patrón de dos pulsos | 2026-12-05 | INCORPORADA; patrón aprobado por `E00-02-LED-OBS` |
-| E00-03-FOTO | TB-03 | Pendiente | Identidad física | Pendiente | Pendiente |
+| E00-03-FOTO | TB-03 | [`IMG-003`](../../../evidencias/imagenes/2026-12-05_h00_TB-03_foto_identidad_01.jpeg); `2026-12-05_h00_TB-03_evidencia_audiovisual_01.md` | Placa conectada y etiqueta física legible | 2026-12-05 22:39 | APROBADA |
 | E00-03-COMP | TB-03 | `2026-12-04_h00_compilacion_variantes.md`; `2026-12-05_h00_TB-03_deteccion_flash_01.md` | Compilación actual `NODE_ID=3` y memoria | 2026-12-05 22:23 | APROBADA |
 | E00-03-FLASH | TB-03 | `2026-12-05_h00_TB-03_flash_01.log`; `2026-12-05_h00_TB-03_deteccion_flash_01.md` | Identidad USB, grabación y puerto objetivo | 2026-12-05 22:23 | APROBADA |
 | E00-03-UART | TB-03 | `2026-12-05_h00_TB-03_uart_01.log`; `2026-12-05_h00_TB-03_uart_resumen_01.md` | Identidad, comandos y dos reinicios | 2026-12-05 22:26 | APROBADA |
 | E00-03-REQ | TB-03 | `2026-12-05_h00_TB-03_trazabilidad_enunciado_01.md` | Requisitos verificados y diferidos frente al enunciado | 2026-12-05 | ACTUALIZADA |
 | E00-03-LED-OBS | TB-03 | `2026-12-05_h00_TB-03_led_observacion_01.md` | Observación directa del patrón de tres pulsos | 2026-12-05 22:36 | APROBADA |
-| E00-03-LED | TB-03 | Pendiente | Secuencia visual | Pendiente | Pendiente |
+| E00-03-LED | TB-03 | [`VID-007`](https://youtu.be/rHKKi0v0sQE); `2026-12-05_h00_TB-03_evidencia_audiovisual_01.md` | Video asociado al patrón de tres pulsos | 2026-12-05 | INCORPORADA; patrón aprobado por `E00-03-LED-OBS` |
 | E00-04-FOTO | TB-04 | Pendiente | Identidad física | Pendiente | Pendiente |
 | E00-04-COMP | TB-04 | `2026-12-04_h00_compilacion_variantes.md` | Compilación `NODE_ID=4` | 2026-12-04 | APROBADA |
 | E00-04-FLASH | TB-04 | Pendiente | Grabación y puerto objetivo | Pendiente | Pendiente |

@@ -21,8 +21,8 @@ TB-03 fue detectada como FTDI `0403:6001`, serie `MFUD5SIW`, grabada con
 `NODE_ID=3` y validada por UART, comandos y dos reinicios. La compilación actual
 ocupó 17122 bytes de flash y 2414 bytes de RAM estática. El operador confirmó
 los tres pulsos, pausa y repetición; la verificación funcional individual está
-aprobada. Su fotografía y video permanecen pendientes. La prueba completa de
-TB-04 también continúa pendiente.
+aprobada. Su fotografía original y el enlace al video fueron incorporados. El
+Hito 0 global continúa abierto únicamente para completar TB-04.
 
 ## Propósito
 

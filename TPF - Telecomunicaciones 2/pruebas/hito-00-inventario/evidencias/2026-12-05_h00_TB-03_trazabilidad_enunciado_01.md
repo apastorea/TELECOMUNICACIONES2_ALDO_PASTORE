@@ -13,7 +13,7 @@ prueba de diagnóstico como una validación completa del nodo WSN.
 | Grabación y salida serie | VERIFICADO | GoodFET y UART a 9600 bit/s |
 | Reinicio reproducible | VERIFICADO | Dos reinicios con identidad estable |
 | Patrón LED de identidad | VERIFICADO: tres pulsos, pausa y repetición | Acta `E00-03-LED-OBS` |
-| Fotografía y video | PENDIENTE | Obtener foto con etiqueta `TB-03` y video deseable |
+| Fotografía y video | VERIFICADO: evidencia incorporada | `E00-03-FOTO` y `E00-03-LED` |
 | Sensores de luz, temperatura, humedad y batería | DIFERIDO | Hito de sensores; no usados por el diagnóstico |
 | Controladores y unidades de sensores | DIFERIDO | Verificar hardware presente y conversiones válidas |
 | Radio IEEE 802.15.4, canal y potencia | DIFERIDO | Hito de enlace; no usados por el diagnóstico |
@@ -29,6 +29,5 @@ prueba de diagnóstico como una validación completa del nodo WSN.
 
 TB-03 superó detección, compilación, grabación, UART, comandos, dos reinicios y
 la observación directa del patrón LED. La verificación funcional individual del
-Hito 0 está **APROBADA**; la fotografía y el video demostrativo permanecen
-pendientes de incorporación. Sensores, radio y WSN siguen diferidos a sus hitos
-específicos.
+Hito 0 está **APROBADA** y su evidencia audiovisual está incorporada. Sensores,
+radio y WSN siguen diferidos a sus hitos específicos.

@@ -6,6 +6,7 @@ Guardar aquí fotografías, capturas y diagramas que documenten resultados.
 |---|---|---|---|---|
 | IMG-001 | [`2026-12-05_h00_TB-01_foto_identidad_01.jpeg`](2026-12-05_h00_TB-01_foto_identidad_01.jpeg) | Placa TelosB conectada por USB con la etiqueta física `TB-01` legible | 2026-12-05 21:08 | Hito 0 / TB-01 |
 | IMG-002 | [`2026-12-05_h00_TB-02_foto_identidad_01.jpeg`](2026-12-05_h00_TB-02_foto_identidad_01.jpeg) | Placa TelosB conectada por USB con la etiqueta física `TB-02` legible | 2026-12-05 22:00 | Hito 0 / TB-02 |
+| IMG-003 | [`2026-12-05_h00_TB-03_foto_identidad_01.jpeg`](2026-12-05_h00_TB-03_foto_identidad_01.jpeg) | Placa TelosB conectada por USB con la etiqueta física `TB-03` legible | 2026-12-05 22:39 | Hito 0 / TB-03 |
 
 Formato de nombre recomendado:
 
