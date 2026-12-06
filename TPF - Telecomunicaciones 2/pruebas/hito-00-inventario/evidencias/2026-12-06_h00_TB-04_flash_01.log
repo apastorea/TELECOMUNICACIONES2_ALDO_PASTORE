@@ -1,0 +1,76 @@
+TPF TelosB: modo=flash NODE_ID=4
+Directorio temporal sin espacios: /home/aldop/.cache/tpf-teleco2/diagnostico_individual
+make: Entering directory '/home/aldop/.cache/tpf-teleco2/diagnostico_individual'
+rm -rf /home/aldop/.cache/tpf-teleco2/diagnostico_individual/bin/telosb/pkg-build/mpaland-printf
+Building application "tpf_telosb_diagnostico" for "telosb" with CPU "msp430".
+
+"make" -C /home/aldop/RIOT/pkg/mpaland-printf/ 
+"make" -C /home/aldop/RIOT/build/pkg/mpaland-printf -f /home/aldop/RIOT/pkg/mpaland-printf/mpaland-printf.mk
+"make" -C /home/aldop/RIOT/boards
+"make" -C /home/aldop/RIOT/boards/common/init
+"make" -C /home/aldop/RIOT/boards/telosb
+"make" -C /home/aldop/RIOT/core
+"make" -C /home/aldop/RIOT/core/lib
+"make" -C /home/aldop/RIOT/cpu/msp430
+"make" -C /home/aldop/RIOT/cpu/msp430/periph
+"make" -C /home/aldop/RIOT/drivers
+"make" -C /home/aldop/RIOT/drivers/periph_common
+"make" -C /home/aldop/RIOT/sys
+"make" -C /home/aldop/RIOT/sys/auto_init
+"make" -C /home/aldop/RIOT/sys/div
+"make" -C /home/aldop/RIOT/sys/frac
+"make" -C /home/aldop/RIOT/sys/isrpipe
+"make" -C /home/aldop/RIOT/sys/libc
+"make" -C /home/aldop/RIOT/sys/malloc_thread_safe
+"make" -C /home/aldop/RIOT/sys/newlib_syscalls_default
+"make" -C /home/aldop/RIOT/sys/preprocessor
+"make" -C /home/aldop/RIOT/sys/shell
+"make" -C /home/aldop/RIOT/sys/stdio
+"make" -C /home/aldop/RIOT/sys/stdio_uart
+"make" -C /home/aldop/RIOT/sys/tsrb
+"make" -C /home/aldop/RIOT/sys/ztimer
+   text	   data	    bss	    dec	    hex	filename
+  15664	   1260	   1036	  17960	   4628	/home/aldop/.cache/tpf-teleco2/diagnostico_individual/bin/telosb/tpf_telosb_diagnostico.elf
+make: Leaving directory '/home/aldop/.cache/tpf-teleco2/diagnostico_individual'
+make: Entering directory '/home/aldop/.cache/tpf-teleco2/diagnostico_individual'
+Building application "tpf_telosb_diagnostico" for "telosb" with CPU "msp430".
+
+"make" -C /home/aldop/RIOT/pkg/mpaland-printf/ 
+"make" -C /home/aldop/RIOT/build/pkg/mpaland-printf -f /home/aldop/RIOT/pkg/mpaland-printf/mpaland-printf.mk
+"make" -C /home/aldop/RIOT/boards
+"make" -C /home/aldop/RIOT/boards/common/init
+"make" -C /home/aldop/RIOT/boards/telosb
+"make" -C /home/aldop/RIOT/core
+"make" -C /home/aldop/RIOT/core/lib
+"make" -C /home/aldop/RIOT/cpu/msp430
+"make" -C /home/aldop/RIOT/cpu/msp430/periph
+"make" -C /home/aldop/RIOT/drivers
+"make" -C /home/aldop/RIOT/drivers/periph_common
+"make" -C /home/aldop/RIOT/sys
+"make" -C /home/aldop/RIOT/sys/auto_init
+"make" -C /home/aldop/RIOT/sys/div
+"make" -C /home/aldop/RIOT/sys/frac
+"make" -C /home/aldop/RIOT/sys/isrpipe
+"make" -C /home/aldop/RIOT/sys/libc
+"make" -C /home/aldop/RIOT/sys/malloc_thread_safe
+"make" -C /home/aldop/RIOT/sys/newlib_syscalls_default
+"make" -C /home/aldop/RIOT/sys/preprocessor
+"make" -C /home/aldop/RIOT/sys/shell
+"make" -C /home/aldop/RIOT/sys/stdio
+"make" -C /home/aldop/RIOT/sys/stdio_uart
+"make" -C /home/aldop/RIOT/sys/tsrb
+"make" -C /home/aldop/RIOT/sys/ztimer
+   text	   data	    bss	    dec	    hex	filename
+  15664	   1260	   1036	  17960	   4628	/home/aldop/.cache/tpf-teleco2/diagnostico_individual/bin/telosb/tpf_telosb_diagnostico.elf
+/home/aldop/RIOT/dist/tools/goodfet/goodfet.bsl --telosb -c /dev/ttyUSB0 -r -e -I -p /home/aldop/.cache/tpf-teleco2/diagnostico_individual/bin/telosb/tpf_telosb_diagnostico.hex
+MSP430 Bootstrap Loader Version: 1.39-goodfet-8
+Mass Erase...
+Transmit default password ...
+Invoking BSL...
+Transmit default password ...
+Current bootstrap loader version: 1.61 (Device ID: f16c)
+Changing baudrate to 38400 ...
+Program ...
+16924 bytes programmed.
+Reset device ...
+make: Leaving directory '/home/aldop/.cache/tpf-teleco2/diagnostico_individual'

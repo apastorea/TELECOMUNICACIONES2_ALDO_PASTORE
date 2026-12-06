@@ -3,3 +3,8 @@
 Makefile text eol=lf
 *.c text eol=lf
 *.h text eol=lf
+
+# Los registros experimentales se conservan byte por byte para que sus hashes
+# SHA-256 sean reproducibles después de clonar el repositorio.
+pruebas/hito-00-inventario/evidencias/*.log -text
+pruebas/hito-00-inventario/evidencias/*.txt -text

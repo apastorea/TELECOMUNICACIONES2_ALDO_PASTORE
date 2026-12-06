@@ -2,4 +2,4 @@ etiqueta_fisica,id_logico,rol,aula_o_ubicacion,puerto_serie,identificador_sistem
 TB-01,1,sink,servidor,COM8;/dev/ttyUSB0,FTDI 0403:6001; MFUD5VNF; BUSID 4-2; MTM-CM5000MSP,FUNCIONAL,2026-12-05,Ensayo individual completo; fotografía original y video incorporados
 TB-02,2,nodo_aula,aula_01,COM7;/dev/ttyUSB0,FTDI 0403:6001; MFUD5W25; BUSID 4-2; MTM-CM5000MSP,FUNCIONAL,2026-12-05,Ensayo individual completo con fotografía y video; sensores y radio diferidos
 TB-03,3,nodo_aula,aula_02,COM6;/dev/ttyUSB0,FTDI 0403:6001; MFUD5SIW; BUSID 4-2; MTM-CM5000MSP,FUNCIONAL,2026-12-05,Ensayo individual completo con fotografía y video; sensores y radio diferidos
-TB-04,4,nodo_aula,aula_03,,,,,
+TB-04,4,nodo_aula,aula_03,/dev/serial/by-id/usb-FTDI_MTM-CM5000MSP_MFTFIXM8-if00-port0,FTDI 0403:6001; MFTFIXM8; MTM-CM5000MSP,FUNCIONAL,2026-12-06,Ensayo individual aprobado; fotografía y video incorporados; sensores y radio diferidos

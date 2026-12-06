@@ -43,4 +43,5 @@ una copia original local.
 **APROBADA** la verificación individual de TB-01 al considerar conjuntamente la
 identidad USB, la grabación, UART, dos reinicios, la observación directa del
 patrón LED, la fotografía original y el enlace de video aportado por el
-operador. El Hito 0 global continúa abierto para TB-02, TB-03 y TB-04.
+operador. El estado global actualizado del Hito 0 se documenta en el README del
+hito.

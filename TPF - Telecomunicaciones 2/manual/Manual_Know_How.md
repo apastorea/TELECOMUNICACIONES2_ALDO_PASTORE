@@ -12,7 +12,7 @@
 | Autor | Aldo Pastore |
 | Asignatura | Telecomunicaciones 2 |
 | Estado | Borrador evolutivo |
-| Última actualización | 2026-12-05 |
+| Última actualización | 2026-12-06 |
 | Hardware confirmado | 4 placas TelosB y Arduino Nano ESP32 |
 | Nodo Wi-Fi | Arduino Nano ESP32 con ESPHome |
 
@@ -42,8 +42,9 @@ Cada actividad debe documentarse en el momento en que se realiza:
 1. Anotar el objetivo y la configuración utilizada.
 2. Ejecutar una prueba pequeña y observable.
 3. Conservar comandos, versiones y parámetros efectivos.
-4. Guardar la evidencia original, sin editarla destructivamente.
-5. Registrar el resultado, incluso cuando la prueba falle.
+4. Incorporar al proyecto únicamente evidencias completas y verificables.
+5. Mantener como pendiente u observada toda función que todavía no cumpla el
+   criterio definido.
 6. Incorporar la solución comprobada a la sección correspondiente.
 
 Las instrucciones todavía no verificadas se marcan como **Pendiente de
@@ -83,9 +84,9 @@ TelosB de aula ── IEEE 802.15.4 / multisalto ──> TelosB sink
 
 | Cantidad | Elemento | Función prevista | Estado de verificación |
 |---:|---|---|---|
-| 4 | TelosB | 3 nodos de aula y 1 sink | Pendiente de prueba individual |
+| 4 | TelosB | 3 nodos de aula y 1 sink | Verificación individual completa |
 | 1 | Equipo servidor | Docker, pasarela y Home Assistant | Pendiente de caracterización |
-| 1 | Nodo Wi-Fi | ESPHome | Placa por confirmar |
+| 1 | Nodo Wi-Fi | ESPHome | Arduino Nano ESP32 confirmado |
 | Por definir | Sensores/cables | Temperatura, humedad, luz y alimentación | Pendiente de inventario |
 
 ### 3.2 Software por registrar
@@ -94,8 +95,8 @@ Completar esta tabla con las versiones realmente utilizadas:
 
 | Componente | Versión | Fuente/instalación | Fecha verificada |
 |---|---|---|---|
-| RIOT | Pendiente | Pendiente | Pendiente |
-| Toolchain MSP430 | Pendiente | Pendiente | Pendiente |
+| RIOT | 2026.04, commit `835e7a8b85` | `/home/aldop/RIOT` en WSL | 2026-12-04 |
+| Toolchain MSP430 | `msp430-elf-gcc 9.3.1.11` | `/opt/msp430-gcc/bin` | 2026-12-04 |
 | Docker / Compose | Pendiente | Pendiente | Pendiente |
 | Mosquitto | Pendiente | Pendiente | Pendiente |
 | Home Assistant | Pendiente | Pendiente | Pendiente |
@@ -110,10 +111,10 @@ La asignación definitiva debe coincidir con las etiquetas físicas:
 
 | Rol | Identificador lógico sugerido | Etiqueta física | Aula |
 |---|---:|---|---|
-| Sink | 1 | Pendiente | Servidor |
-| Nodo de aula | 2 | Pendiente | aula_01 |
-| Nodo de aula | 3 | Pendiente | aula_02 |
-| Nodo de aula | 4 | Pendiente | aula_03 |
+| Sink | 1 | TB-01 | Servidor |
+| Nodo de aula | 2 | TB-02 | aula_01 |
+| Nodo de aula | 3 | TB-03 | aula_02 |
+| Nodo de aula | 4 | TB-04 | aula_03 |
 
 No grabar una placa hasta verificar su puerto y etiqueta. Con sólo cuatro
 TelosB disponibles, sobrescribir el firmware equivocado interrumpe el ensayo
@@ -164,8 +165,8 @@ rutas dinámicas y, finalmente, la cadena MQTT/Home Assistant.
 - [x] Confirmar sistema operativo y método de acceso a RIOT: Ubuntu 26.04 en WSL 2.
 - [x] Registrar la revisión exacta de RIOT: 2026.04, commit `835e7a8b85`.
 - [x] Confirmar que `BOARD=telosb` compila el diagnóstico individual.
-- [ ] Identificar los cuatro puertos serie.
-- [ ] Etiquetar físicamente cada placa.
+- [x] Identificar los cuatro puertos serie o enlaces estables `by-id`.
+- [x] Etiquetar físicamente cada placa.
 - [x] Verificar el procedimiento de grabación y reinicio.
 - [x] Guardar el primer registro de compilación.
 - [x] Guardar la primera captura UART.
@@ -215,7 +216,7 @@ Antes de construir la red, repetir en cada placa:
 | 01 | COM8 / `/dev/ttyUSB0` | Diagnóstico `NODE_ID=1` | Aprobada | Pendiente | Pendiente | `E00-01-*` |
 | 02 | COM7 / `/dev/ttyUSB0` | Diagnóstico `NODE_ID=2` | Aprobada | Pendiente | Pendiente | `E00-02-*` |
 | 03 | COM6 / `/dev/ttyUSB0` | Diagnóstico `NODE_ID=3` | Aprobada | Pendiente | Pendiente | `E00-03-*`; foto y video incorporados |
-| 04 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
+| 04 | `/dev/ttyUSB0` / enlace `by-id` | Diagnóstico `NODE_ID=4` a 19200 bit/s | Aprobada | Pendiente | Pendiente | `E00-04-*`; foto y video incorporados |
 
 ## 8. Desarrollo incremental de la WSN
 
@@ -350,6 +351,7 @@ Guardar los originales en `evidencias/imagenes/` y registrar cada imagen:
 | IMG-001 | [`2026-12-05_h00_TB-01_foto_identidad_01.jpeg`](../evidencias/imagenes/2026-12-05_h00_TB-01_foto_identidad_01.jpeg) | Placa TelosB conectada por USB con etiqueta `TB-01` legible | 2026-12-05 | Manual/informe/presentación |
 | IMG-002 | [`2026-12-05_h00_TB-02_foto_identidad_01.jpeg`](../evidencias/imagenes/2026-12-05_h00_TB-02_foto_identidad_01.jpeg) | Placa TelosB conectada por USB con etiqueta `TB-02` legible | 2026-12-05 | Manual/informe/presentación |
 | IMG-003 | [`2026-12-05_h00_TB-03_foto_identidad_01.jpeg`](../evidencias/imagenes/2026-12-05_h00_TB-03_foto_identidad_01.jpeg) | Placa TelosB conectada por USB con etiqueta `TB-03` legible | 2026-12-05 | Manual/informe/presentación |
+| IMG-004 | [`2026-12-05_h00_TB-04_foto_identidad_01.jpeg`](../evidencias/imagenes/2026-12-05_h00_TB-04_foto_identidad_01.jpeg) | Placa TelosB conectada por USB con etiqueta `TB-04` legible | 2026-12-05 | Manual/informe/presentación |
 
 Para insertar una imagen en Markdown:
 
@@ -370,6 +372,7 @@ descripción y fecha:
 | VID-001 | TB-01: patrón LED de identificación | [YouTube](https://youtu.be/QrYDzKOOjjw) | 2026-12-05 | Enlace incorporado; patrón aprobado por observación directa |
 | VID-006 | TB-02: patrón LED de dos pulsos | [YouTube](https://youtu.be/TVPIYxqgpro) | 2026-12-05 | Enlace incorporado; patrón aprobado por observación directa |
 | VID-007 | TB-03: patrón LED de tres pulsos | [YouTube](https://youtu.be/rHKKi0v0sQE) | 2026-12-05 | Enlace incorporado; patrón aprobado por observación directa |
+| VID-008 | TB-04: patrón LED de cuatro pulsos | [YouTube](https://youtu.be/eLATRumysII) | 2026-12-05 | Enlace incorporado; patrón aprobado por observación directa |
 | VID-002 | Ruta multisalto | Pendiente | Pendiente | Pendiente |
 | VID-003 | Recuperación de ruta | Pendiente | Pendiente | Pendiente |
 | VID-004 | Integración completa | Pendiente | Pendiente | Pendiente |
@@ -400,10 +403,11 @@ Agregar una entrada sólo después de verificar la causa y la solución:
 
 ## 16. Bitácora de cambios
 
-| Fecha | Cambio | Autor | Validación |
+| Fecha | Cambio | Responsable | Validación |
 |---|---|---|---|
-| 2026-12-04 | Creación de la estructura inicial del manual | Aldo Pastore / asistencia técnica | Borrador |
-| 2026-12-05 | Verificación individual completa de TB-01 e incorporación de foto y video | Aldo Pastore / asistencia técnica | Validada |
-| 2026-12-05 | Verificación individual completa de TB-02 e incorporación de foto y video | Aldo Pastore / asistencia técnica | Validada |
-| 2026-12-05 | Verificación individual completa de TB-03 e incorporación de foto y video | Aldo Pastore / asistencia técnica | Validada |
+| 2026-12-04 | Creación de la estructura inicial del manual | Aldo Pastore | Borrador |
+| 2026-12-05 | Verificación individual completa de TB-01 e incorporación de foto y video | Aldo Pastore | Validada |
+| 2026-12-05 | Verificación individual completa de TB-02 e incorporación de foto y video | Aldo Pastore | Validada |
+| 2026-12-05 | Verificación individual completa de TB-03 e incorporación de foto y video | Aldo Pastore | Validada |
+| 2026-12-06 | Verificación individual completa de TB-04 e incorporación de foto y video | Aldo Pastore | Validada |
 

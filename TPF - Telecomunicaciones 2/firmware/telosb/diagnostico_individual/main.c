@@ -32,7 +32,7 @@ static void print_identity(void)
     printf("NODE_ID=%u\n", (unsigned)NODE_ID);
     puts("BOARD=telosb");
     puts("MCU=MSP430F1611");
-    puts("UART_BAUD=9600");
+    puts("UART_BAUD=19200");
     printf("LED_PATTERN=%u pulsos en LED0\n", (unsigned)NODE_ID);
 }
 
@@ -111,6 +111,15 @@ static int cmd_uptime(int argc, char **argv)
     return 0;
 }
 
+static int cmd_version(int argc, char **argv)
+{
+    (void)argc;
+    (void)argv;
+
+    puts(RIOT_VERSION);
+    return 0;
+}
+
 static int cmd_leds(int argc, char **argv)
 {
     if (argc != 2) {
@@ -154,6 +163,7 @@ static const shell_command_t commands[] = {
     { "id", "Muestra la identidad y configuracion de la placa", cmd_id },
     { "uptime", "Muestra el tiempo activo en milisegundos", cmd_uptime },
     { "leds", "Controla LEDs o reactiva el patron de identidad", cmd_leds },
+    { "version", "Muestra la version de RIOT", cmd_version },
     { NULL, NULL, NULL }
 };
 
@@ -163,7 +173,7 @@ int main(void)
 
     leds_off();
     print_identity();
-    puts("Comandos: help, id, uptime, leds, version, reboot");
+    puts("Comandos: help, id, uptime, leds, version");
 
     ztimer_periodic_init(ZTIMER_MSEC,
                          &pattern_timer,

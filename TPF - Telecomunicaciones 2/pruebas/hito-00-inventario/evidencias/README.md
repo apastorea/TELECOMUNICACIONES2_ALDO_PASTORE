@@ -26,8 +26,12 @@ repetir una prueba.
 | E00-03-REQ | TB-03 | `2026-12-05_h00_TB-03_trazabilidad_enunciado_01.md` | Requisitos verificados y diferidos frente al enunciado | 2026-12-05 | ACTUALIZADA |
 | E00-03-LED-OBS | TB-03 | `2026-12-05_h00_TB-03_led_observacion_01.md` | Observación directa del patrón de tres pulsos | 2026-12-05 22:36 | APROBADA |
 | E00-03-LED | TB-03 | [`VID-007`](https://youtu.be/rHKKi0v0sQE); `2026-12-05_h00_TB-03_evidencia_audiovisual_01.md` | Video asociado al patrón de tres pulsos | 2026-12-05 | INCORPORADA; patrón aprobado por `E00-03-LED-OBS` |
-| E00-04-FOTO | TB-04 | Pendiente | Identidad física | Pendiente | Pendiente |
-| E00-04-COMP | TB-04 | `2026-12-04_h00_compilacion_variantes.md` | Compilación `NODE_ID=4` | 2026-12-04 | APROBADA |
-| E00-04-FLASH | TB-04 | Pendiente | Grabación y puerto objetivo | Pendiente | Pendiente |
-| E00-04-UART | TB-04 | Pendiente | Arranque e identidad | Pendiente | Pendiente |
-| E00-04-LED | TB-04 | Pendiente | Secuencia visual | Pendiente | Pendiente |
+| E00-04-FOTO | TB-04 | [`IMG-004`](../../../evidencias/imagenes/2026-12-05_h00_TB-04_foto_identidad_01.jpeg); `2026-12-06_h00_TB-04_evidencia_audiovisual_01.md` | Placa conectada y etiqueta física legible | 2026-12-05 | APROBADA |
+| E00-04-USB | TB-04 | `2026-12-06_h00_TB-04_deteccion_usb_01.log`; `2026-12-06_h00_TB-04_verificacion_01.md` | VID:PID, serie, puerto y enlace estable | 2026-12-06 | APROBADA |
+| E00-04-COMP | TB-04 | `2026-12-06_h00_TB-04_flash_01.log`; `2026-12-06_h00_TB-04_verificacion_01.md` | Compilación `NODE_ID=4` y memoria | 2026-12-06 | APROBADA |
+| E00-04-FLASH | TB-04 | `2026-12-06_h00_TB-04_flash_01.log`; `2026-12-06_h00_TB-04_verificacion_01.md` | Grabación GoodFET y reset del dispositivo | 2026-12-06 | APROBADA |
+| E00-04-UART | TB-04 | `2026-12-06_h00_TB-04_uart_validada_01.txt`; `2026-12-06_h00_TB-04_verificacion_01.md` | Identidad y comandos diagnósticos completos | 2026-12-06 | APROBADA |
+| E00-04-RESET | TB-04 | `2026-12-06_h00_TB-04_uart_validada_01.txt`; `2026-12-06_h00_TB-04_verificacion_01.md` | Dos arranques físicos con identidad estable | 2026-12-06 | APROBADA |
+| E00-04-REQ | TB-04 | `2026-12-06_h00_TB-04_verificacion_01.md` | Trazabilidad de la verificación individual | 2026-12-06 | ACTUALIZADA |
+| E00-04-LED-OBS | TB-04 | `2026-12-06_h00_TB-04_evidencia_audiovisual_01.md` | Observación de cuatro pulsos, pausa y repetición | 2026-12-05 | APROBADA |
+| E00-04-LED | TB-04 | [`VID-008`](https://youtu.be/eLATRumysII); `2026-12-06_h00_TB-04_evidencia_audiovisual_01.md` | Video asociado al patrón de cuatro pulsos | 2026-12-05 | INCORPORADA |

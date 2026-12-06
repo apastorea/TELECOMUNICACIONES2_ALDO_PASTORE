@@ -1,0 +1,73 @@
+REGISTRO UART VALIDADO - TB-04
+Fecha: 2026-12-06
+Velocidad: 19200 bit/s
+Firmware: RIOT 2026.04, NODE_ID=4
+
+=== ARRANQUE FISICO 1 ===
+2026-12-06 12:42:46,471 # main(): This is RIOT! (Version: 2026.04)
+2026-12-06 12:42:46,503 # TPF TelosB - diagnostico individual
+2026-12-06 12:42:46,503 # NODE_ID=4
+2026-12-06 12:42:46,519 # BOARD=telosb
+2026-12-06 12:42:46,519 # MCU=MSP430F1611
+2026-12-06 12:42:46,535 # UART_BAUD=19200
+2026-12-06 12:42:46,550 # LED_PATTERN=4 pulsos en LED0
+2026-12-06 12:42:46,567 # Comandos: help, id, uptime, leds, version
+
+=== COMANDOS ===
+2026-12-06 12:43:44,256 # help
+2026-12-06 12:43:44,288 # Command              Description
+2026-12-06 12:43:44,304 # ---------------------------------------
+2026-12-06 12:43:44,352 # id                   Muestra la identidad y configuracion de la placa
+2026-12-06 12:43:44,384 # uptime               Muestra el tiempo activo en milisegundos
+2026-12-06 12:43:44,432 # leds                 Controla LEDs o reactiva el patron de identidad
+2026-12-06 12:43:44,464 # version              Muestra la version de RIOT
+
+2026-12-06 12:43:50,359 # id
+2026-12-06 12:43:50,375 # TPF TelosB - diagnostico individual
+2026-12-06 12:43:50,375 # NODE_ID=4
+2026-12-06 12:43:50,391 # BOARD=telosb
+2026-12-06 12:43:50,407 # MCU=MSP430F1611
+2026-12-06 12:43:50,408 # UART_BAUD=19200
+2026-12-06 12:43:50,423 # LED_PATTERN=4 pulsos en LED0
+
+2026-12-06 12:43:56,317 # uptime
+2026-12-06 12:43:56,333 # UPTIME_MS=84249
+
+2026-12-06 12:44:02,325 # leds 0
+2026-12-06 12:44:02,325 # LEDS=LED0
+2026-12-06 12:44:08,715 # leds 1
+2026-12-06 12:44:08,715 # LEDS=LED1
+2026-12-06 12:44:15,090 # leds 2
+2026-12-06 12:44:15,090 # LEDS=LED2
+2026-12-06 12:44:21,016 # leds all
+2026-12-06 12:44:21,017 # LEDS=ALL
+2026-12-06 12:44:27,663 # leds off
+2026-12-06 12:44:27,663 # LEDS=OFF
+2026-12-06 12:44:35,428 # leds id
+2026-12-06 12:44:35,444 # LEDS=ID_PATTERN
+
+2026-12-06 12:44:41,036 # version
+2026-12-06 12:44:41,036 # 2026.04
+
+=== ARRANQUE FISICO 2 ===
+2026-12-06 12:47:11,365 # main(): This is RIOT! (Version: 2026.04)
+2026-12-06 12:47:11,382 # TPF TelosB - diagnostico individual
+2026-12-06 12:47:11,382 # NODE_ID=4
+2026-12-06 12:47:11,397 # BOARD=telosb
+2026-12-06 12:47:11,398 # MCU=MSP430F1611
+2026-12-06 12:47:11,414 # UART_BAUD=19200
+2026-12-06 12:47:11,429 # LED_PATTERN=4 pulsos en LED0
+2026-12-06 12:47:11,461 # Comandos: help, id, uptime, leds, version
+
+2026-12-06 12:47:48,160 # id
+2026-12-06 12:47:48,176 # TPF TelosB - diagnostico individual
+2026-12-06 12:47:48,192 # NODE_ID=4
+2026-12-06 12:47:48,192 # BOARD=telosb
+2026-12-06 12:47:48,208 # MCU=MSP430F1611
+2026-12-06 12:47:48,208 # UART_BAUD=19200
+2026-12-06 12:47:48,224 # LED_PATTERN=4 pulsos en LED0
+
+2026-12-06 12:47:54,615 # uptime
+2026-12-06 12:47:54,615 # UPTIME_MS=51865
+
+RESULTADO: APROBADA

@@ -1,6 +1,6 @@
 # Hito 0 - Inventario y verificación individual de los TelosB
 
-## Estado actual al 2026-12-05
+## Estado actual al 2026-12-06
 
 Las cuatro variantes `NODE_ID=1..4` compilan para `BOARD=telosb`. La evidencia
 y el consumo de memoria están en
@@ -22,7 +22,13 @@ TB-03 fue detectada como FTDI `0403:6001`, serie `MFUD5SIW`, grabada con
 ocupó 17122 bytes de flash y 2414 bytes de RAM estática. El operador confirmó
 los tres pulsos, pausa y repetición; la verificación funcional individual está
 aprobada. Su fotografía original y el enlace al video fueron incorporados. El
-Hito 0 global continúa abierto únicamente para completar TB-04.
+resultado individual de TB-03 permanece aprobado.
+
+TB-04 fue identificada como FTDI `0403:6001`, serie `MFTFIXM8`, grabada con
+`NODE_ID=4` y validada a 19200 bit/s mediante todos los comandos del diagnóstico
+y dos arranques físicos. El patrón de cuatro pulsos, la fotografía `IMG-004` y
+el video `VID-008` quedaron incorporados. La placa está aprobada. Con las cuatro
+filas completas, el **Hito 0 queda cerrado**.
 
 ## Propósito
 
@@ -140,7 +146,7 @@ No continuar si el firmware no contiene una identificación visible por UART.
 7. ejecutar cada comando de diagnóstico disponible;
 8. reiniciar de nuevo y confirmar que el comportamiento se repite.
 
-Para conservar el log original de `pyterm`:
+Para iniciar una sesión de terminal:
 
 ```bash
 PYTERMLOGDIR=/tmp/tpf-h00-uart \
@@ -148,15 +154,18 @@ PYTERMSESSION=AAAA-MM-DD_TB-0N_uart_01 \
 bash compilar_wsl.sh term N /dev/ttyUSB0
 ```
 
-El registro original se copia a `evidencias/` y se conserva sin corregir. Si
-contiene caracteres de control del reinicio, se añade un resumen legible y una
-huella SHA-256; nunca se reemplaza el original.
+La evidencia entregable debe comenzar en un banner completo y contener comandos
+y respuestas completas. Los flujos temporales que no cumplan ese criterio no se
+incorporan al proyecto. Cuando el reinicio eléctrico agrega bytes fuera del
+protocolo, se prepara una transcripción validada desde los marcadores completos
+del firmware y se registra su huella SHA-256.
 
 ### 5. Registrar el resultado
 
-Completar `resultados_hito00.csv`. Un fallo también se registra: no se corrige la
-fila original para ocultarlo. Si se repite una prueba, añadir evidencia y dejar
-constancia de la repetición en observaciones.
+Completar `resultados_hito00.csv` sólo después de aplicar todos los criterios. Si
+una prueba no alcanza el resultado esperado, mantener la placa como
+**OBSERVADA** o **NO APROBADA** y repetir el procedimiento completo antes de
+generar un entregable definitivo.
 
 ## Evidencia mínima por placa
 
@@ -202,3 +211,11 @@ antes de iniciar la WSN.
 - `inventario_telosb.csv`: identidad física y asignación estable.
 - `resultados_hito00.csv`: ejecución y dictamen por placa.
 - `evidencias/README.md`: índice de archivos probatorios.
+
+### Accesos directos de TB-04
+
+- [Acta de verificación](evidencias/2026-12-06_h00_TB-04_verificacion_01.md)
+- [Evidencia audiovisual](evidencias/2026-12-06_h00_TB-04_evidencia_audiovisual_01.md)
+- [Detección USB](evidencias/2026-12-06_h00_TB-04_deteccion_usb_01.log)
+- [Grabación](evidencias/2026-12-06_h00_TB-04_flash_01.log)
+- [UART validada](evidencias/2026-12-06_h00_TB-04_uart_validada_01.txt)

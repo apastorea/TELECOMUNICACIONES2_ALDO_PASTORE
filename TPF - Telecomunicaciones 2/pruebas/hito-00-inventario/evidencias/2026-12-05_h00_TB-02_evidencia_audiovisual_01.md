@@ -43,4 +43,4 @@ una copia original local.
 identidad USB, la grabación, UART, dos reinicios, la observación directa del
 patrón LED, la fotografía original y el enlace de video aportado por el
 operador. Sensores, radio y funciones WSN permanecen diferidos a sus hitos. El
-Hito 0 global continúa abierto para TB-03 y TB-04.
+estado global actualizado del Hito 0 se documenta en el README del hito.

@@ -27,6 +27,17 @@ Implementar y evaluar una red con cuatro TelosB y RIOT:
 - [Inventario de imágenes](evidencias/imagenes/README.md): capturas, fotografías
   y diagramas utilizados como evidencia.
 
+## Por dónde empezar
+
+1. Leer este README para conocer el alcance y el estado general.
+2. Consultar el [Manual know how](manual/Manual_Know_How.md) para reproducir la
+   instalación y los ensayos.
+3. Revisar [Pruebas](pruebas/README.md) para acceder a los hitos y sus criterios
+   de aprobación.
+4. Abrir el [Hito 0](pruebas/hito-00-inventario/README.md) para ver el inventario
+   y la verificación individual de los cuatro TelosB.
+5. Usar el [Informe](informe/Informe_TPF.md) como documento académico principal.
+
 ## Estado
 
 | Frente | Estado |
@@ -35,7 +46,7 @@ Implementar y evaluar una red con cuatro TelosB y RIOT:
 | Manual know how | Borrador evolutivo |
 | Informe | Borrador evolutivo |
 | Presentación | Borrador visual creado |
-| Verificación individual de los TelosB | Pendiente |
+| Verificación individual de los TelosB | Completa: 4 de 4 placas aprobadas |
 | Firmware WSN final | Pendiente |
 | Integración IoT | Pendiente |
 | Ensayos y resultados | Pendiente |
@@ -57,6 +68,9 @@ datos/              Datos crudos y procesados
 pruebas/            Planes, scripts y resultados de prueba
 versiones/          Registro del entorno utilizado
 ```
+
+Cada carpeta tiene un README frontal que explica su propósito, el contenido que
+debe guardarse allí y los enlaces al siguiente nivel de detalle.
 
 ## Política de evidencias
 

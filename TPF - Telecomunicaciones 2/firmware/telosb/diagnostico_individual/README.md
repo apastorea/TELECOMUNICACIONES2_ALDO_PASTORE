@@ -45,9 +45,9 @@ bash compilar_wsl.sh term 1 /dev/ttyUSB0
 
 No ejecutar `term` hasta que termine `flash`. El programador GoodFET y la
 aplicación UART pueden utilizar velocidades distintas; la consola RIOT del
-firmware queda configurada por la placa a 9600 bit/s.
+firmware queda configurada a 19200 bit/s.
 
-La consola RIOT del TelosB utiliza 9600 bit/s. Ejecutar y registrar:
+La consola RIOT del TelosB utiliza 19200 bit/s. Ejecutar y registrar:
 
 ```text
 help
@@ -61,6 +61,10 @@ leds off
 leds id
 version
 ```
+
+La interfaz diagnóstica publica solamente `help`, `id`, `uptime`, `leds` y
+`version`. Para comprobar un reinicio, presionar el botón físico **RESET** y
+confirmar la aparición de un nuevo banner seguida de `id` y `uptime`.
 
 Después de verificar el patrón y la identidad, colocar la etiqueta física antes
 de desconectar la placa.

@@ -8,7 +8,7 @@
 **Asignatura:** Telecomunicaciones 2  
 **Docente:** Pendiente de completar  
 **Fecha de entrega:** Pendiente de completar  
-**Estado:** Borrador evolutivo; resultados experimentales pendientes
+**Estado:** Borrador evolutivo; Hito 0 completo e integración WSN pendiente
 
 ---
 
@@ -172,7 +172,8 @@ Arduino Nano ESP32 -------- Wi-Fi / API ESPHome -----------^
 **Pendiente:** insertar el plano de las tres aulas, posiciones, distancias y
 enlaces utilizables comprobados.
 
-![Plano pendiente](../evidencias/imagenes/pendiente_plano_aulas.png)
+El plano se incorporará cuando se registren las posiciones y distancias reales;
+por el momento no se presenta una figura provisional como evidencia.
 
 ## 6. Diseño del protocolo WSN
 
@@ -304,7 +305,7 @@ campaña de verificación produjo los siguientes resultados:
 | TB-01 | FTDI `0403:6001`, serie `MFUD5VNF` | Aprobada | Aprobada, 17118 bytes | Aprobada, dos reinicios | Aprobado por observación directa | Foto incorporada y video enlazado |
 | TB-02 | FTDI `0403:6001`, serie `MFUD5W25` | Aprobada | Aprobada, 17118 bytes | Aprobada, dos reinicios | Aprobado por observación directa | Foto incorporada y video enlazado |
 | TB-03 | FTDI `0403:6001`, serie `MFUD5SIW` | Aprobada | Aprobada, 17122 bytes | Aprobada, dos reinicios | Aprobado por observación directa | Foto incorporada y video enlazado |
-| TB-04 | Pendiente | Aprobada previamente | Pendiente | Pendiente | Pendiente | Pendiente |
+| TB-04 | FTDI `0403:6001`, serie `MFTFIXM8` | Aprobada | Aprobada, 16924 bytes | Aprobada a 19200 bit/s; dos arranques físicos | Aprobado por observación directa | Foto incorporada y video enlazado |
 
 TB-01 informó `NODE_ID=1`, `MCU=MSP430F1611`, UART a 9600 bit/s y RIOT
 2026.04. Respondió a los comandos de identidad, tiempo activo y control de LED,
@@ -312,8 +313,7 @@ y recuperó la misma identidad después de dos reinicios. Los registros original
 y sus huellas SHA-256 se conservan en
 `pruebas/hito-00-inventario/evidencias/`. La fotografía `IMG-001` muestra la
 placa conectada y la etiqueta `TB-01` legible; el video `VID-001` quedó enlazado
-como respaldo del patrón. La prueba individual de TB-01 está aprobada. El Hito 0
-global continúa abierto únicamente hasta completar la prueba física de TB-04.
+como respaldo del patrón. La prueba individual de TB-01 está aprobada.
 
 TB-02 informó `NODE_ID=2` y el patrón de dos pulsos en LED0. Respondió a los
 comandos de identidad, tiempo activo y control de LED, y conservó la identidad
@@ -334,6 +334,17 @@ la validación funcional individual está aprobada. La fotografía `IMG-003` y e
 video `VID-007` quedaron incorporados.
 
 ![Placa TelosB conectada por USB con la etiqueta TB-03 legible](../evidencias/imagenes/2026-12-05_h00_TB-03_foto_identidad_01.jpeg)
+
+TB-04 fue identificada como FTDI `0403:6001`, serie `MFTFIXM8`, y asociada al
+enlace estable `/dev/serial/by-id/usb-FTDI_MTM-CM5000MSP_MFTFIXM8-if00-port0`.
+El firmware `NODE_ID=4` ocupó 16924 bytes de flash y 2296 bytes de RAM estática.
+GoodFET completó la grabación sin errores. La UART a 19200 bit/s respondió a
+`help`, `id`, `uptime`, todas las variantes de `leds` y `version`; dos arranques
+físicos conservaron la identidad. La fotografía `IMG-004` y el video `VID-008`
+documentan la etiqueta y el patrón de cuatro pulsos. TB-04 está aprobada y el
+Hito 0 queda cerrado para las cuatro placas.
+
+![Placa TelosB conectada por USB con la etiqueta TB-04 legible](../evidencias/imagenes/2026-12-05_h00_TB-04_foto_identidad_01.jpeg)
 
 ![Placa TelosB conectada por USB con la etiqueta TB-02 legible](../evidencias/imagenes/2026-12-05_h00_TB-02_foto_identidad_01.jpeg)
 
@@ -418,6 +429,7 @@ Guardar originales en `datos/crudos/` y derivados reproducibles en
 | IMG-001 | `2026-12-05_h00_TB-01_foto_identidad_01.jpeg` | Placa TelosB conectada por USB y etiqueta `TB-01` legible | 9.1 |
 | IMG-002 | `2026-12-05_h00_TB-02_foto_identidad_01.jpeg` | Placa TelosB conectada por USB y etiqueta `TB-02` legible | 9.1 |
 | IMG-003 | `2026-12-05_h00_TB-03_foto_identidad_01.jpeg` | Placa TelosB conectada por USB y etiqueta `TB-03` legible | 9.1 |
+| IMG-004 | `2026-12-05_h00_TB-04_foto_identidad_01.jpeg` | Placa TelosB conectada por USB y etiqueta `TB-04` legible | 9.1 |
 
 ### D. Videos demostrativos
 
@@ -426,6 +438,7 @@ Guardar originales en `datos/crudos/` y derivados reproducibles en
 | VID-001 | TB-01: patrón LED de identificación | [YouTube](https://youtu.be/QrYDzKOOjjw) | 2026-12-05 |
 | VID-006 | TB-02: patrón LED de dos pulsos | [YouTube](https://youtu.be/TVPIYxqgpro) | 2026-12-05 |
 | VID-007 | TB-03: patrón LED de tres pulsos | [YouTube](https://youtu.be/rHKKi0v0sQE) | 2026-12-05 |
+| VID-008 | TB-04: patrón LED de cuatro pulsos | [YouTube](https://youtu.be/eLATRumysII) | 2026-12-05 |
 | VID-002 | Ruta multisalto | Pendiente | Pendiente |
 | VID-003 | Recuperación de ruta | Pendiente | Pendiente |
 | VID-004 | Sistema completo | Pendiente | Pendiente |

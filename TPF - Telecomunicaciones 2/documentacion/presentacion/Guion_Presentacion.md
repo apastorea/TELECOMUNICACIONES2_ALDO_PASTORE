@@ -29,7 +29,7 @@ deben distinguirse como evidencia experimental y conservar su archivo original.
 
 ## Publicación
 
-El borrador editable se mantiene en una presentación viva de ChatGPT Spaces.
-Antes de la entrega se exportará una copia compartible y se añadirá aquí el
-enlace o archivo aprobado para el profesor.
+El borrador editable se mantiene junto con este guion. Antes de la entrega se
+exportará una copia compartible y se añadirá aquí el enlace o archivo aprobado
+para el profesor.
 

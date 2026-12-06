@@ -41,7 +41,7 @@ install -m 0644 "${script_dir}/Makefile" "${stage_dir}/Makefile"
 install -m 0644 "${script_dir}/main.c" "${stage_dir}/main.c"
 
 export PATH="${toolchain_dir}:${PATH}"
-make_args=("NODE_ID=${node_id}" "RIOTBASE=${riotbase}" "BOARD=telosb")
+make_args=("NODE_ID=${node_id}" "RIOTBASE=${riotbase}" "BOARD=telosb" "BAUD=19200")
 
 echo "TPF TelosB: modo=${mode} NODE_ID=${node_id}"
 echo "Directorio temporal sin espacios: ${stage_dir}"
